@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>跨平台 AI 工具情報晨報（Threads / Reddit / GitHub / PTT）</title>
+<style>
+  :root {
+    --bg: #000000;
+    --panel: #0d0d0d;
+    --panel-hover: #161616;
+    --border: #2a2a2a;
+    --border-bright: #444444;
+    --text: #f2f2f2;
+    --muted: #8e8e93;
+    --accent: #00e5ff;
+    --green: #00e676;
+    --yellow: #ffea00;
+    --orange: #ff9100;
+    --red: #ff5252;
+    --purple: #d500f9;
+    --blue: #2979ff;
+    --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    padding: 12px 16px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    margin-bottom: 14px;
+  }
+
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .status-dot { width: 10px; height: 10px; background: var(--green); display: inline-block; }
+  .status-dot.paused { background: var(--yellow); }
+  .status-dot.error { background: var(--red); }
+  .brand h1 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.5px; }
+  .brand .badge {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+  }
+
+  .meta-box {
+    color: var(--muted);
+    padding: 4px 8px;
+    border: 1px solid var(--border);
+    background: #050505;
+  }
+  .meta-box span { color: var(--text); font-weight: 700; }
+
+  button, select, input[type="text"] {
+    background: #141414;
+    color: var(--text);
+    border: 1px solid var(--border-bright);
+    padding: 5px 10px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    cursor: pointer;
+  }
+  button:hover, select:hover { background: #222222; border-color: var(--accent); }
+  button.active {
+    background: var(--accent);
+    color: #000000;
+    border-color: var(--accent);
+    font-weight: 700;
+  }
+  .btn-brief {
+    display: inline-block;
+    background: #0d2418;
+    color: var(--green);
+    border: 1px solid var(--green);
+    padding: 5px 10px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .btn-brief:hover {
+    background: var(--green);
+    color: #000000;
+  }
+
+  .time-range-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    margin-bottom: 14px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+  }
+  .time-range-label { color: var(--muted); margin-right: 6px; font-weight: 700; }
+  .range-btn { padding: 4px 10px; font-size: 0.8rem; }
+  .range-btn.active {
+    background: var(--green);
+    color: #000000;
+    border-color: var(--green);
+    font-weight: 700;
+  }
+
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .kpi-card { background: var(--panel); border: 1px solid var(--border); padding: 12px 14px; }
+  .kpi-label { font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
+  .kpi-val { font-family: var(--font-mono); font-size: 1.65rem; font-weight: 700; color: var(--text); }
+  .kpi-sub { font-family: var(--font-mono); font-size: 0.75rem; color: var(--green); margin-top: 2px; }
+
+  .view-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+  .tab-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tab-btn { padding: 7px 14px; font-size: 0.88rem; font-family: var(--font-sans); font-weight: 700; }
+
+  .topic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 12px;
+  }
+  .topic-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 14px;
+    cursor: pointer;
+  }
+  .topic-card:hover { border-color: var(--accent); background: var(--panel-hover); }
+  .topic-card.selected { border: 2px solid var(--accent); }
+
+  .topic-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .topic-title { font-size: 1.02rem; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+  .color-tag { width: 10px; height: 10px; display: inline-block; }
+  .topic-stats { font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent); font-weight: 700; }
+
+  .bar-track { width: 100%; height: 8px; background: #1c1c1c; margin: 8px 0 10px; overflow: hidden; }
+  .bar-fill { height: 100%; width: 0%; transition: width 0.3s ease; }
+
+  .topic-metrics {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .topic-preview {
+    font-size: 0.85rem;
+    color: #cccccc;
+    border-top: 1px solid #1f1f1f;
+    padding-top: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .detail-panel {
+    margin-top: 16px;
+    background: var(--panel);
+    border: 1px solid var(--accent);
+    padding: 16px;
+  }
+  .detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+  }
+
+  .post-list { display: flex; flex-direction: column; gap: 10px; }
+  .post-item { background: #080808; border: 1px solid var(--border); padding: 12px 14px; }
+  .post-item:hover { border-color: var(--border-bright); }
+
+  .post-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+  }
+  .post-author { color: var(--accent); font-weight: 700; }
+  .post-src-badge {
+    padding: 1px 6px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    border: 1px solid #555;
+    margin-right: 6px;
+  }
+  .src-Threads { color: #ffffff; border-color: #ffffff; }
+  .src-Reddit  { color: #ff6e40; border-color: #ff6e40; }
+  .src-GitHub  { color: #00e676; border-color: #00e676; }
+  .src-PTT     { color: #40c4ff; border-color: #40c4ff; }
+
+  .post-cat-badge { padding: 1px 6px; font-size: 0.75rem; color: #000; font-weight: 700; }
+  .post-tag-badge { padding: 1px 6px; font-size: 0.74rem; border: 1px solid #444; color: #ddd; }
+  .post-time { color: var(--muted); }
+  .post-content { font-size: 0.94rem; color: var(--text); margin-bottom: 8px; white-space: pre-wrap; word-break: break-word; }
+
+  .post-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--muted);
+    border-top: 1px dashed #222;
+    padding-top: 6px;
+  }
+  .post-engagement span { margin-right: 12px; }
+  .post-engagement strong { color: var(--text); }
+  .post-link { color: var(--yellow); text-decoration: none; border: 1px solid #333; padding: 2px 8px; }
+  .post-link:hover { border-color: var(--yellow); background: #1a1a00; }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: #0f0f0f;
+    border: 1px solid var(--accent);
+    width: 100%;
+    max-width: 720px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 18px;
+  }
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+  .mode-section { border: 1px solid var(--border); padding: 12px; margin-bottom: 12px; background: #080808; }
+  .mode-section h3 { font-size: 0.95rem; margin-bottom: 6px; color: var(--accent); }
+  textarea {
+    width: 100%;
+    height: 150px;
+    background: #000000;
+    color: var(--green);
+    border: 1px solid var(--border-bright);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    padding: 8px;
+    margin-top: 8px;
+    resize: vertical;
+  }
+  .hidden { display: none !important; }
+  .notice-bar {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    padding: 6px 12px;
+    background: #111;
+    border-left: 3px solid var(--green);
+    color: #ddd;
+    margin-bottom: 12px;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span id="statusDot" class="status-dot"></span>
+    <h1>跨平台 AI 工具情報晨報（Threads / Reddit / GitHub / PTT）</h1>
+    <span id="sourceModeBadge" class="badge">本機 JSON 自動監控</span>
+  </div>
+  <div class="controls">
+    <div class="meta-box">晨報基準日: <span id="elTargetDate">--</span></div>
+    <div class="meta-box">最後同步: <span id="elLastSync">--:--:--</span></div>
+    <div class="meta-box">下次檢查: <span id="elCountdown">06:00:00</span></div>
+    <select id="selInterval" title="自動檢查頻率">
+      <option value="3600">每 1 小時</option>
+      <option value="21600" selected>每 6 小時</option>
+      <option value="43200">每 12 小時</option>
+      <option value="86400">每 24 小時</option>
+    </select>
+    <a id="btnOpenBrief" class="btn-brief" href="./morning_brief.txt" target="_blank" rel="noopener noreferrer" title="新分頁開啟今日純文字晨報（方便複製分享）">開啟今日純文字晨報</a>
+    <button id="btnManualSync">立即讀取</button>
+    <button id="btnTogglePause">暫停</button>
+    <button id="btnOpenSettings">資料源設定</button>
+  </div>
+</header>
+
+<div id="noticeBar" class="notice-bar">
+  跨平台情報系統就緒：自動偵測 ./threads_data.json（彙整 Threads、Reddit、GitHub 與 PTT 每日最新動態）。
+</div>
+
+<section class="time-range-bar" id="timeRangeBar">
+  <span class="time-range-label">統計時間區間：</span>
+  <button class="range-btn" data-range="TODAY">今日結算新增</button>
+  <button class="range-btn" data-range="7">往前一週 (7天)</button>
+  <button class="range-btn" data-range="30">一個月 (30天)</button>
+  <button class="range-btn" data-range="90">三個月 (90天)</button>
+  <button class="range-btn" data-range="180">六個月 (180天)</button>
+  <button class="range-btn" data-range="365">一年 (365天)</button>
+  <button class="range-btn active" data-range="ALL">全部累積庫存</button>
+</section>
+
+<section class="kpi-strip">
+  <div class="kpi-card">
+    <div class="kpi-label" id="kpiRangeTitle">選定區間貼文總數</div>
+    <div class="kpi-val" id="kpiRangePosts" style="color: var(--green);">0</div>
+    <div class="kpi-sub" id="kpiRangeSub">總庫存共 0 篇</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">今日結算新增</div>
+    <div class="kpi-val" id="kpiTodayNew">+0</div>
+    <div class="kpi-sub" id="kpiSourceBreakdown">Threads / Reddit / GitHub / PTT</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">區間總互動/星數熱度</div>
+    <div class="kpi-val" id="kpiTotalEngagement" style="color: var(--accent);">0</div>
+    <div class="kpi-sub" id="kpiAvgEngagement">平均每筆熱度：0</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">區間聲量冠軍工具</div>
+    <div class="kpi-val" id="kpiTopTool" style="font-size: 1.25rem; padding-top: 6px; color: var(--yellow);">--</div>
+    <div class="kpi-sub" id="kpiTopToolShare">佔比：0%</div>
+  </div>
+</section>
+
+<nav class="view-tabs">
+  <div class="tab-group">
+    <button id="tabViewTool" class="tab-btn active">視角一：6 大 AI 工具熱度總覽</button>
+    <button id="tabViewFeed" class="tab-btn">視角二：跨平台貼文與爆文排行</button>
+  </div>
+  <div class="controls">
+    <select id="selFilterSource" title="篩選情報來源平台">
+      <option value="ALL">全部平台 (4 源)</option>
+      <option value="Threads">Threads 台灣社群</option>
+      <option value="Reddit">Reddit 全球深度討論</option>
+      <option value="GitHub">GitHub 熱門開源專案</option>
+      <option value="PTT">PTT 台灣在地看板</option>
+    </select>
+    <select id="selFilterTool">
+      <option value="ALL">全部 AI 工具</option>
+    </select>
+    <select id="selSortBy">
+      <option value="balanced" selected>跨平台均衡熱度 (高→低)</option>
+      <option value="time">依發布時間排序 (新→舊)</option>
+      <option value="engagement">依原始熱度/星數 (高→低)</option>
+    </select>
+    <input type="text" id="inpSearch" placeholder="搜尋作者、專案或關鍵字...">
+  </div>
+</nav>
+
+<main id="viewToolContainer">
+  <div class="topic-grid" id="toolGrid"></div>
+
+  <section id="toolDetailPanel" class="detail-panel hidden">
+    <div class="detail-header">
+      <div>
+        <h2 id="detailToolTitle" style="font-size: 1.1rem; color: var(--accent);">工具明細</h2>
+        <div id="detailToolSub" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted);"></div>
+      </div>
+      <button id="btnCloseDetail">關閉明細 [X]</button>
+    </div>
+    <div class="post-list" id="detailPostList"></div>
+  </section>
+</main>
+
+<main id="viewFeedContainer" class="hidden">
+  <div class="post-list" id="allPostList"></div>
+</main>
+
+<div id="settingsModal" class="modal-backdrop">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>資料來源設定（桌電本地排程 / 範例 / 手動 JSON）</h2>
+      <button id="btnCloseModal">關閉 [ESC]</button>
+    </div>
+
+    <div class="mode-section">
+      <h3>模式一：自動讀取本地 JSON 檔案（學校桌電每日 00:00 排程預設）</h3>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <input type="text" id="inpJsonUrl" value="./threads_data.json" style="flex: 1; min-width: 220px;">
+        <button id="btnUseAutoJson" class="active">啟用此路徑並立即讀取</button>
+      </div>
+    </div>
+
+    <div class="mode-section">
+      <h3>模式二：內建四大平台展示資料</h3>
+      <button id="btnLoadDemo">載入內建跨平台展示資料</button>
+    </div>
+
+    <div class="mode-section">
+      <h3>模式三：手動貼上 JSON 數據即時渲染</h3>
+      <textarea id="txtManualJson" placeholder='{"target_date": "2026-11-30", "posts": [...]}'></textarea>
+      <div style="display: flex; gap: 8px; margin-top: 8px;">
+        <button id="btnApplyManualJson">套用貼上的 JSON</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  "use strict";
+
+  const TOOLS = [
+    { id: "antigravity", name: "Google Antigravity",      color: "#00e5ff" },
+    { id: "claude",      name: "Claude Code / Cowork",    color: "#ff9100" },
+    { id: "notebooklm",  name: "Google NotebookLM",       color: "#00e676" },
+    { id: "gemini_gas",  name: "Gemini Canvas / GAS",     color: "#2979ff" },
+    { id: "n8n",         name: "n8n / Make 自動化",       color: "#ff5252" },
+    { id: "vibecoding",  name: "Cursor / Vibe Coding",    color: "#d500f9" }
+  ];
+
+  function buildDemoData() {
+    const now = new Date();
+    const fmt = (daysAgo, hhmm) => {
+      const d = new Date(now.getTime() - daysAgo * 86400000);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day} ${hhmm}`;
+    };
+
+    return {
+      target_date: fmt(0, "").trim(),
+      updated_at: fmt(0, "00:00:15"),
+      keyword: "Threads + Reddit + GitHub + PTT 跨平台情報",
+      posts: [
+        {
+          id: "th_101",
+          source: "Threads",
+          author: "@tw_dev_walker",
+          tool: "antigravity",
+          tag: "開發與實測",
+          time: fmt(0, "23:18"),
+          is_today: true,
+          likes: 412,
+          reposts: 89,
+          replies: 34,
+          content: "用 Google Antigravity 開三個平行 Agent 同時處理專案：一個寫前端元件、一個寫 API 測試、一個查文件，本機端直接跑完自動驗證，早上來驗收超省事。",
+          url: "https://www.threads.net/"
+        },
+        {
+          id: "gh_201",
+          source: "GitHub",
+          author: "@antigravity-community",
+          tool: "antigravity",
+          tag: "自動化工作流",
+          time: fmt(0, "20:05"),
+          is_today: true,
+          likes: 1280,
+          reposts: 215,
+          replies: 18,
+          content: "【GitHub 專案｜Markdown】awesome-antigravity-skills (★ 1280)\n精選 50+ 個可直接套用的 Google Antigravity 自動化技能規範檔，涵蓋網頁爬蟲、試算表自動化與教育行政報表生成。",
+          url: "https://github.com/"
+        },
+        {
+          id: "rd_301",
+          source: "Reddit",
+          author: "u/agent_architect",
+          tool: "claude",
+          tag: "實戰教學",
+          time: fmt(2, "18:40"),
+          is_today: false,
+          likes: 645,
+          reposts: 0,
+          replies: 94,
+          content: "【r/ClaudeAI】How I structured my CLAUDE.md and multi-agent hooks to eliminate 90% of repetitive refactoring bugs\n分享在大型專案中透過規則檔與自動化測試鉤子讓 Agent 自我驗證的完整架構...",
+          url: "https://www.reddit.com/r/ClaudeAI/"
+        },
+        {
+          id: "ptt_401",
+          source: "PTT",
+          author: "edu_tech_tw",
+          tool: "notebooklm",
+          tag: "教育與行政",
+          time: fmt(5, "14:22"),
+          is_today: false,
+          likes: 100,
+          reposts: 0,
+          replies: 100,
+          content: "【PTT Teacher 版】[心得] 用 NotebookLM + Gemini 整理全校研習紀錄與課程地圖實戰",
+          url: "https://www.ptt.cc/bbs/Teacher/index.html"
+        }
+      ]
+    };
+  }
+
+  const DEFAULT_INTERVAL = 21600;
+
+  const state = {
+    mode: "AUTO_JSON",
+    jsonUrl: "./threads_data.json",
+    intervalSec: DEFAULT_INTERVAL,
+    countdown: DEFAULT_INTERVAL,
+    paused: false,
+    activeView: "TOOL",
+    timeRange: "ALL",
+    selectedToolId: null,
+    filterSource: "ALL",
+    filterTool: "ALL",
+    sortBy: "balanced",
+    searchQuery: "",
+    data: null,
+    isFetching: false
+  };
+
+  const dom = {
+    statusDot: document.getElementById("statusDot"),
+    sourceModeBadge: document.getElementById("sourceModeBadge"),
+    elTargetDate: document.getElementById("elTargetDate"),
+    elLastSync: document.getElementById("elLastSync"),
+    elCountdown: document.getElementById("elCountdown"),
+    selInterval: document.getElementById("selInterval"),
+    btnManualSync: document.getElementById("btnManualSync"),
+    btnTogglePause: document.getElementById("btnTogglePause"),
+    btnOpenSettings: document.getElementById("btnOpenSettings"),
+    noticeBar: document.getElementById("noticeBar"),
+
+    timeRangeBar: document.getElementById("timeRangeBar"),
+    kpiRangeTitle: document.getElementById("kpiRangeTitle"),
+    kpiRangePosts: document.getElementById("kpiRangePosts"),
+    kpiRangeSub: document.getElementById("kpiRangeSub"),
+    kpiTodayNew: document.getElementById("kpiTodayNew"),
+    kpiSourceBreakdown: document.getElementById("kpiSourceBreakdown"),
+    kpiTotalEngagement: document.getElementById("kpiTotalEngagement"),
+    kpiAvgEngagement: document.getElementById("kpiAvgEngagement"),
+    kpiTopTool: document.getElementById("kpiTopTool"),
+    kpiTopToolShare: document.getElementById("kpiTopToolShare"),
+
+    tabViewTool: document.getElementById("tabViewTool"),
+    tabViewFeed: document.getElementById("tabViewFeed"),
+    selFilterSource: document.getElementById("selFilterSource"),
+    selFilterTool: document.getElementById("selFilterTool"),
+    selSortBy: document.getElementById("selSortBy"),
+    inpSearch: document.getElementById("inpSearch"),
+
+    viewToolContainer: document.getElementById("viewToolContainer"),
+    toolGrid: document.getElementById("toolGrid"),
+    toolDetailPanel: document.getElementById("toolDetailPanel"),
+    detailToolTitle: document.getElementById("detailToolTitle"),
+    detailToolSub: document.getElementById("detailToolSub"),
+    detailPostList: document.getElementById("detailPostList"),
+    btnCloseDetail: document.getElementById("btnCloseDetail"),
+
+    viewFeedContainer: document.getElementById("viewFeedContainer"),
+    allPostList: document.getElementById("allPostList"),
+
+    settingsModal: document.getElementById("settingsModal"),
+    btnCloseModal: document.getElementById("btnCloseModal"),
+    inpJsonUrl: document.getElementById("inpJsonUrl"),
+    btnUseAutoJson: document.getElementById("btnUseAutoJson"),
+    btnLoadDemo: document.getElementById("btnLoadDemo"),
+    txtManualJson: document.getElementById("txtManualJson"),
+    btnApplyManualJson: document.getElementById("btnApplyManualJson")
+  };
+
+  TOOLS.forEach(t => {
+    const opt = document.createElement("option");
+    opt.value = t.id;
+    opt.textContent = t.name;
+    dom.selFilterTool.appendChild(opt);
+  });
+
+  function formatDuration(totalSec) {
+    const s = Math.max(0, Math.floor(totalSec));
+    const hrs = String(Math.floor(s / 3600)).padStart(2, "0");
+    const mins = String(Math.floor((s % 3600) / 60)).padStart(2, "0");
+    const secs = String(s % 60).padStart(2, "0");
+    return `${hrs}:${mins}:${secs}`;
+  }
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function calcEngagement(p) {
+    return (Number(p.likes) || 0) + (Number(p.reposts) || 0) + (Number(p.replies) || 0);
+  }
+
+  function buildPlatformMaxMap(posts) {
+    const maxMap = { Threads: 1, Reddit: 1, GitHub: 1, PTT: 1 };
+    posts.forEach(p => {
+      const s = p.source || "Threads";
+      const eng = calcEngagement(p);
+      if (eng > (maxMap[s] || 1)) maxMap[s] = eng;
+    });
+    return maxMap;
+  }
+
+  function calcBalancedScore(p, maxMap) {
+    const s = p.source || "Threads";
+    const eng = calcEngagement(p);
+    if (eng <= 0) return 0;
+    const maxEng = Math.max(1, maxMap[s] || 1);
+    return Math.round((Math.log10(eng + 1) / Math.log10(maxEng + 1)) * 100);
+  }
+
+  function applySearchAndSort(posts, maxMap) {
+    let result = posts.slice();
+    if (state.searchQuery.trim() !== "") {
+      const q = state.searchQuery.trim().toLowerCase();
+      result = result.filter(p =>
+        (p.author || "").toLowerCase().includes(q) ||
+        (p.content || "").toLowerCase().includes(q) ||
+        (p.tag || "").toLowerCase().includes(q) ||
+        (p.source || "").toLowerCase().includes(q)
+      );
+    }
+    if (state.sortBy === "balanced") {
+      result.sort((a, b) =>
+        calcBalancedScore(b, maxMap) - calcBalancedScore(a, maxMap) ||
+        String(b.time || "").localeCompare(String(a.time || ""))
+      );
+    } else if (state.sortBy === "engagement") {
+      result.sort((a, b) => calcEngagement(b) - calcEngagement(a));
+    } else {
+      result.sort((a, b) => String(b.time || "").localeCompare(String(a.time || "")));
+    }
+    return result;
+  }
+
+  function getToolMeta(toolId) {
+    return TOOLS.find(t => t.id === toolId) || TOOLS[0];
+  }
+
+  function formatNowTime() {
+    return new Date().toTimeString().split(" ")[0];
+  }
+
+  function getPostAgeDays(timeStr) {
+    if (!timeStr) return 0;
+    const normalized = String(timeStr).trim().replace(" ", "T");
+    const ts = Date.parse(normalized);
+    if (isNaN(ts)) return 0;
+    return (Date.now() - ts) / 86400000;
+  }
+
+  function filterPosts(posts) {
+    let list = posts;
+    if (state.filterSource !== "ALL") {
+      list = list.filter(p => (p.source || "Threads") === state.filterSource);
+    }
+    if (state.timeRange === "TODAY") {
+      list = list.filter(p => Boolean(p.is_today) || getPostAgeDays(p.time) <= 1.2);
+    } else if (state.timeRange !== "ALL") {
+      const maxDays = Number(state.timeRange) || 365;
+      list = list.filter(p => getPostAgeDays(p.time) <= maxDays);
+    }
+    return list;
+  }
+
+  function getRangeLabel(rangeVal) {
+    const map = {
+      TODAY: "今日結算新增",
+      "7": "往前一週 (近 7 天)",
+      "30": "往前一個月 (近 30 天)",
+      "90": "往前三個月 (近 90 天)",
+      "180": "往前六個月 (近 180 天)",
+      "365": "往前一年 (近 365 天)",
+      ALL: "全部累積庫存"
+    };
+    return map[rangeVal] || "全部累積庫存";
+  }
+
+  async function fetchLocalJson() {
+    if (state.isFetching) return;
+    state.isFetching = true;
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 5000);
+
+    try {
+      const cacheBuster = (state.jsonUrl.includes("?") ? "&" : "?") + "_t=" + Date.now();
+      const res = await fetch(state.jsonUrl + cacheBuster, { signal: controller.signal, cache: "no-store" });
+      clearTimeout(timeoutId);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+
+      const json = await res.json();
+      if (!json || !Array.isArray(json.posts)) throw new Error("JSON 格式缺少 posts 陣列");
+
+      state.data = json;
+      dom.statusDot.className = state.paused ? "status-dot paused" : "status-dot";
+      dom.elLastSync.textContent = formatNowTime();
+      dom.noticeBar.textContent = "跨平台同步正常：已載入最新本機資料檔 (" + state.jsonUrl + ")，總庫存共 " + json.posts.length + " 筆情報。";
+      renderAll();
+    } catch (err) {
+      clearTimeout(timeoutId);
+      if (!state.data) {
+        state.data = buildDemoData();
+        renderAll();
+      }
+      dom.statusDot.className = "status-dot error";
+      dom.elLastSync.textContent = formatNowTime() + " (沿用舊檔)";
+      dom.noticeBar.textContent = "提示：尚未偵測到 " + state.jsonUrl + "（" + err.message + "），目前先顯示四大平台晨報範例。";
+    } finally {
+      state.isFetching = false;
+    }
+  }
+
+  function renderAll() {
+    const data = state.data || buildDemoData();
+    const rawPosts = Array.isArray(data.posts) ? data.posts : [];
+    const activePosts = filterPosts(rawPosts);
+
+    dom.elTargetDate.textContent = data.target_date || "--";
+
+    const totalAllCount = rawPosts.length;
+    const todayCount = rawPosts.filter(p => Boolean(p.is_today)).length;
+
+    // 計算各平台來源數量分布
+    const srcCounts = { Threads: 0, Reddit: 0, GitHub: 0, PTT: 0 };
+    activePosts.forEach(p => {
+      const s = p.source || "Threads";
+      srcCounts[s] = (srcCounts[s] || 0) + 1;
+    });
+    dom.kpiSourceBreakdown.textContent = `Th:${srcCounts.Threads} | Rd:${srcCounts.Reddit} | GH:${srcCounts.GitHub} | PTT:${srcCounts.PTT}`;
+
+    const platformMaxMap = buildPlatformMaxMap(activePosts);
+
+    let totalEngagement = 0;
+    const toolStats = {};
+    TOOLS.forEach(t => {
+      toolStats[t.id] = { meta: t, count: 0, todayCount: 0, engagement: 0, topPost: null };
+    });
+
+    activePosts.forEach(p => {
+      const eng = calcEngagement(p);
+      totalEngagement += eng;
+      const tid = toolStats[p.tool] ? p.tool : "antigravity";
+      toolStats[tid].count += 1;
+      if (p.is_today) toolStats[tid].todayCount += 1;
+      toolStats[tid].engagement += eng;
+      if (!toolStats[tid].topPost) {
+        toolStats[tid].topPost = p;
+      } else if (state.sortBy === "time") {
+        if (String(p.time || "").localeCompare(String(toolStats[tid].topPost.time || "")) > 0) {
+          toolStats[tid].topPost = p;
+        }
+      } else if (state.sortBy === "balanced") {
+        const curScore = calcBalancedScore(p, platformMaxMap);
+        const bestScore = calcBalancedScore(toolStats[tid].topPost, platformMaxMap);
+        if (curScore > bestScore || (curScore === bestScore && String(p.time || "").localeCompare(String(toolStats[tid].topPost.time || "")) > 0)) {
+          toolStats[tid].topPost = p;
+        }
+      } else if (eng > calcEngagement(toolStats[tid].topPost)) {
+        toolStats[tid].topPost = p;
+      }
+    });
+
+    let topToolObj = null;
+    Object.values(toolStats).forEach(st => {
+      if (!topToolObj || st.count > topToolObj.count || (st.count === topToolObj.count && st.engagement > topToolObj.engagement)) {
+        topToolObj = st;
+      }
+    });
+
+    dom.kpiRangeTitle.textContent = getRangeLabel(state.timeRange) + "情報數";
+    dom.kpiRangePosts.textContent = activePosts.length.toLocaleString();
+    dom.kpiRangeSub.textContent = "資料庫總累積：" + totalAllCount.toLocaleString() + " 筆";
+    dom.kpiTodayNew.textContent = "+" + todayCount.toLocaleString();
+    dom.kpiTotalEngagement.textContent = totalEngagement.toLocaleString();
+    dom.kpiAvgEngagement.textContent = "平均每筆熱度：" + (activePosts.length > 0 ? Math.round(totalEngagement / activePosts.length) : 0);
+
+    if (topToolObj && topToolObj.count > 0) {
+      dom.kpiTopTool.textContent = topToolObj.meta.name;
+      const share = Math.round((topToolObj.count / activePosts.length) * 100);
+      dom.kpiTopToolShare.textContent = "區間佔比：" + share + "% (" + topToolObj.count + " 筆)";
+    } else {
+      dom.kpiTopTool.textContent = "尚無資料";
+      dom.kpiTopToolShare.textContent = "佔比：0%";
+    }
+
+    const sortedTools = Object.values(toolStats).sort((a, b) => b.count - a.count || b.engagement - a.engagement);
+    dom.toolGrid.innerHTML = sortedTools.map(st => {
+      const pct = activePosts.length > 0 ? Math.round((st.count / activePosts.length) * 100) : 0;
+      const isSelected = state.selectedToolId === st.meta.id;
+      const previewText = st.topPost
+        ? "[" + escapeHtml(st.topPost.source || "Threads") + "] " + escapeHtml(st.topPost.content)
+        : "此篩選條件尚無收錄情報";
+
+      return `
+        <div class="topic-card ${isSelected ? "selected" : ""}" data-tool-id="${st.meta.id}">
+          <div class="topic-header">
+            <div class="topic-title">
+              <span class="color-tag" style="background:${st.meta.color};"></span>
+              <span>${escapeHtml(st.meta.name)}</span>
+            </div>
+            <div class="topic-stats">${st.count} 筆 (${pct}%)</div>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:${pct}%; background:${st.meta.color};"></div>
+          </div>
+          <div class="topic-metrics">
+            <span>今日新增：<strong style="color:var(--green);">+${st.todayCount}</strong> ｜ 區間熱度：${st.engagement.toLocaleString()}</span>
+            <span>展開明細 →</span>
+          </div>
+          <div class="topic-preview">${previewText}</div>
+        </div>
+      `;
+    }).join("");
+
+    dom.toolGrid.querySelectorAll(".topic-card").forEach(card => {
+      card.addEventListener("click", () => {
+        const tid = card.getAttribute("data-tool-id");
+        state.selectedToolId = (state.selectedToolId === tid) ? null : tid;
+        renderAll();
+      });
+    });
+
+    if (state.selectedToolId && toolStats[state.selectedToolId]) {
+      const target = toolStats[state.selectedToolId];
+      dom.toolDetailPanel.classList.remove("hidden");
+      dom.detailToolTitle.textContent = "【" + target.meta.name + "】" + getRangeLabel(state.timeRange) + "精選情報";
+      const toolPosts = activePosts.filter(p => (toolStats[p.tool] ? p.tool : "antigravity") === state.selectedToolId);
+      const filtered = applySearchAndSort(toolPosts, platformMaxMap);
+      const searchHint = state.searchQuery.trim() ? `（關鍵字篩選後 ${filtered.length} 筆）` : "";
+      dom.detailToolSub.textContent = "收錄 " + target.count + " 筆" + searchHint + "（今日新增 +" + target.todayCount + " 筆）｜ 區間熱度：" + target.engagement.toLocaleString();
+      dom.detailPostList.innerHTML = filtered.length > 0
+        ? renderPostItems(filtered, platformMaxMap)
+        : '<div class="post-item" style="color:var(--muted);">此篩選條件內尚無情報。</div>';
+    } else {
+      dom.toolDetailPanel.classList.add("hidden");
+    }
+
+    let feedBase = activePosts.slice();
+    if (state.filterTool !== "ALL") {
+      feedBase = feedBase.filter(p => p.tool === state.filterTool);
+    }
+    const feedPosts = applySearchAndSort(feedBase, platformMaxMap);
+
+    dom.allPostList.innerHTML = feedPosts.length > 0
+      ? renderPostItems(feedPosts, platformMaxMap)
+      : '<div class="post-item" style="color:var(--muted);">此條件下查無符合的情報。</div>';
+  }
+
+  function renderPostItems(list, maxMap) {
+    return list.map((p, idx) => {
+      const meta = getToolMeta(p.tool);
+      const eng = calcEngagement(p);
+      const bal = calcBalancedScore(p, maxMap || { Threads: 1, Reddit: 1, GitHub: 1, PTT: 1 });
+      const src = escapeHtml(p.source || "Threads");
+      const todayBadge = p.is_today ? '<span style="color:var(--green); font-weight:700;">[今日新增]</span> ' : "";
+      const tagBadge = p.tag ? `<span class="post-tag-badge" style="margin-left:6px;">${escapeHtml(p.tag)}</span>` : "";
+      const safeUrl = (p.url && /^https?:\/\//i.test(p.url)) ? escapeHtml(p.url) : "https://www.threads.net/";
+      const metricLabel1 = src === "GitHub" ? "Stars" : (src === "PTT" ? "推文" : "讚/Score");
+      const balancedSpan = state.sortBy === "balanced" ? `<span>均衡分: <strong style="color:var(--yellow);">${bal}</strong></span>` : "";
+
+      return `
+        <article class="post-item">
+          <div class="post-top">
+            <div>
+              <span style="color:var(--muted); margin-right:6px;">#${idx + 1}</span>
+              <span class="post-src-badge src-${src}">${src}</span>
+              <span class="post-author">${escapeHtml(p.author)}</span>
+              <span class="post-cat-badge" style="background:${meta.color}; margin-left:8px;">${escapeHtml(meta.name)}</span>
+              ${tagBadge}
+            </div>
+            <div class="post-time">${todayBadge}${escapeHtml(p.time)}</div>
+          </div>
+          <div class="post-content">${escapeHtml(p.content)}</div>
+          <div class="post-bottom">
+            <div class="post-engagement">
+              ${balancedSpan}
+              <span>總熱度: <strong style="color:var(--accent);">${eng}</strong></span>
+              <span>${metricLabel1}: <strong>${Number(p.likes) || 0}</strong></span>
+              <span>轉發/Fork: <strong>${Number(p.reposts) || 0}</strong></span>
+              <span>留言/Issue: <strong>${Number(p.replies) || 0}</strong></span>
+            </div>
+            <a class="post-link" href="${safeUrl}" target="_blank" rel="noopener noreferrer">開啟 ${src} 原文 ↗</a>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  dom.timeRangeBar.querySelectorAll(".range-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      dom.timeRangeBar.querySelectorAll(".range-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.timeRange = btn.getAttribute("data-range");
+      renderAll();
+    });
+  });
+
+  dom.selInterval.addEventListener("change", (e) => {
+    state.intervalSec = Number(e.target.value) || DEFAULT_INTERVAL;
+    state.countdown = state.intervalSec;
+    dom.elCountdown.textContent = formatDuration(state.countdown);
+  });
+
+  dom.btnManualSync.addEventListener("click", () => {
+    state.countdown = state.intervalSec;
+    dom.elCountdown.textContent = formatDuration(state.countdown);
+    if (state.mode === "AUTO_JSON") {
+      fetchLocalJson();
+    } else {
+      dom.elLastSync.textContent = formatNowTime();
+      renderAll();
+    }
+  });
+
+  dom.btnTogglePause.addEventListener("click", () => {
+    state.paused = !state.paused;
+    dom.btnTogglePause.textContent = state.paused ? "繼續" : "暫停";
+    dom.btnTogglePause.classList.toggle("active", state.paused);
+    dom.statusDot.className = state.paused ? "status-dot paused" : "status-dot";
+  });
+
+  dom.tabViewTool.addEventListener("click", () => {
+    state.activeView = "TOOL";
+    dom.tabViewTool.classList.add("active");
+    dom.tabViewFeed.classList.remove("active");
+    dom.viewToolContainer.classList.remove("hidden");
+    dom.viewFeedContainer.classList.add("hidden");
+  });
+
+  dom.tabViewFeed.addEventListener("click", () => {
+    state.activeView = "FEED";
+    dom.tabViewFeed.classList.add("active");
+    dom.tabViewTool.classList.remove("active");
+    dom.viewFeedContainer.classList.remove("hidden");
+    dom.viewToolContainer.classList.add("hidden");
+  });
+
+  dom.btnCloseDetail.addEventListener("click", () => {
+    state.selectedToolId = null;
+    renderAll();
+  });
+
+  dom.selFilterSource.addEventListener("change", (e) => {
+    state.filterSource = e.target.value;
+    renderAll();
+  });
+
+  dom.selFilterTool.addEventListener("change", (e) => {
+    state.filterTool = e.target.value;
+    if (state.activeView !== "FEED") dom.tabViewFeed.click();
+    renderAll();
+  });
+
+  dom.selSortBy.addEventListener("change", (e) => {
+    state.sortBy = e.target.value;
+    renderAll();
+  });
+
+  dom.inpSearch.addEventListener("input", (e) => {
+    state.searchQuery = e.target.value;
+    if (state.activeView !== "FEED" && !state.selectedToolId) dom.tabViewFeed.click();
+    renderAll();
+  });
+
+  dom.btnOpenSettings.addEventListener("click", () => dom.settingsModal.classList.add("open"));
+  dom.btnCloseModal.addEventListener("click", () => dom.settingsModal.classList.remove("open"));
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") dom.settingsModal.classList.remove("open");
+  });
+
+  dom.btnUseAutoJson.addEventListener("click", () => {
+    const url = dom.inpJsonUrl.value.trim();
+    if (!url) return;
+    state.mode = "AUTO_JSON";
+    state.jsonUrl = url;
+    state.countdown = state.intervalSec;
+    dom.elCountdown.textContent = formatDuration(state.countdown);
+    dom.sourceModeBadge.textContent = "本機 JSON 自動監控";
+    dom.settingsModal.classList.remove("open");
+    fetchLocalJson();
+  });
+
+  dom.btnLoadDemo.addEventListener("click", () => {
+    state.mode = "DEMO";
+    state.data = buildDemoData();
+    dom.sourceModeBadge.textContent = "內建四大平台展示";
+    dom.statusDot.className = "status-dot";
+    dom.elLastSync.textContent = formatNowTime();
+    dom.settingsModal.classList.remove("open");
+    renderAll();
+  });
+
+  dom.btnApplyManualJson.addEventListener("click", () => {
+    try {
+      const parsed = JSON.parse(dom.txtManualJson.value);
+      if (!parsed || !Array.isArray(parsed.posts)) {
+        alert("JSON 格式錯誤：最外層必須包含 \"posts\": [...] 陣列。");
+        return;
+      }
+      state.mode = "MANUAL";
+      state.data = parsed;
+      dom.sourceModeBadge.textContent = "手動貼上 JSON";
+      dom.statusDot.className = "status-dot";
+      dom.elLastSync.textContent = formatNowTime();
+      dom.settingsModal.classList.remove("open");
+      renderAll();
+    } catch (err) {
+      alert("JSON 解析失敗：\n" + err.message);
+    }
+  });
+
+  setInterval(() => {
+    if (state.paused) return;
+    state.countdown -= 1;
+    if (state.countdown <= 0) {
+      state.countdown = state.intervalSec;
+      if (state.mode === "AUTO_JSON") fetchLocalJson();
+    }
+    dom.elCountdown.textContent = formatDuration(state.countdown);
+  }, 1000);
+
+  state.data = buildDemoData();
+  renderAll();
+  fetchLocalJson();
+})();
+</script>
+</body>
+</html>

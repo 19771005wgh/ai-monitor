@@ -1,0 +1,9 @@
+# 預設忽略資料夾內所有檔案，避免 Threads 登入憑證 (threads_profile/) 與本機私密檔案外洩
+*
+
+# 僅允許推送公開戰情室所需的靜態檔案
+!.gitignore
+!.nojekyll
+!index.html
+!threads_data.json
+!morning_brief.txt
