@@ -110,6 +110,22 @@
     background: var(--green);
     color: #000000;
   }
+  .btn-report {
+    display: inline-block;
+    background: #082433;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 5px 10px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .btn-report:hover {
+    background: var(--accent);
+    color: #000000;
+  }
 
   .time-range-bar {
     display: flex;
@@ -337,6 +353,7 @@
       <option value="43200">每 12 小時</option>
       <option value="86400">每 24 小時</option>
     </select>
+    <a id="btnOpenReport" class="btn-report" href="./daily_report.html" target="_blank" rel="noopener noreferrer" title="新分頁開啟每日 Top 10 AI 深度精讀報告">開啟每日深度報告</a>
     <a id="btnOpenBrief" class="btn-brief" href="./morning_brief.txt" target="_blank" rel="noopener noreferrer" title="新分頁開啟今日純文字晨報（方便複製分享）">開啟今日純文字晨報</a>
     <button id="btnManualSync">立即讀取</button>
     <button id="btnTogglePause">暫停</button>
