@@ -1,83 +1,83 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-11-30
-資料更新時間：2026-11-30 11:24:45
-資料庫總筆數：700 筆
-今日新增總數：109 筆（Threads: 38 ｜ Reddit: 48 ｜ GitHub: 23 ｜ PTT: 0）
+基準日期　　：2026-12-02
+資料更新時間：2026-12-02 09:03:18
+資料庫總筆數：788 筆
+今日新增總數：103 筆（Threads: 45 ｜ Reddit: 35 ｜ GitHub: 16 ｜ PTT: 7）
 
 --------------------------------------------------------------------
 一、6 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. Google Antigravity     ｜ 今日新增 +42 篇 ｜ 累計 165 篇 ｜ 總熱度 1,024,012
-  2. Claude Code / Cowork   ｜ 今日新增 +23 篇 ｜ 累計 193 篇 ｜ 總熱度 1,447,839
-  3. Gemini Canvas / GAS    ｜ 今日新增 +23 篇 ｜ 累計 138 篇 ｜ 總熱度 78,454
-  4. n8n / Make 自動化         ｜ 今日新增 +14 篇 ｜ 累計 114 篇 ｜ 總熱度 449,760
-  5. Cursor / Vibe Coding   ｜ 今日新增 + 4 篇 ｜ 累計  58 篇 ｜ 總熱度 10,358
-  6. Google NotebookLM      ｜ 今日新增 + 3 篇 ｜ 累計  32 篇 ｜ 總熱度 29,117
+  1. Google Antigravity     ｜ 今日新增 +27 篇 ｜ 累計 185 篇 ｜ 總熱度 1,141,056
+  2. Gemini Canvas / GAS    ｜ 今日新增 +26 篇 ｜ 累計 164 篇 ｜ 總熱度 83,779
+  3. Claude Code / Cowork   ｜ 今日新增 +23 篇 ｜ 累計 211 篇 ｜ 總熱度 1,456,927
+  4. n8n / Make 自動化         ｜ 今日新增 +18 篇 ｜ 累計 129 篇 ｜ 總熱度 453,083
+  5. Cursor / Vibe Coding   ｜ 今日新增 + 5 篇 ｜ 累計  63 篇 ｜ 總熱度 13,779
+  6. Google NotebookLM      ｜ 今日新增 + 4 篇 ｜ 累計  36 篇 ｜ 總熱度 30,307
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 212,499 / Fork 61,702 / Issue 1,317（總熱度 275,518）
+[01] [GitHub] [Claude Code / Cowork] @affaan-m ｜ ★ 314,578 / Fork 46,144 / Issue 249（總熱度 360,971）
+     摘要：【GitHub 專案｜JavaScript】affaan-m/ECC (★ 313038) The agent harness performance optimization system. Skills, instincts, mem…
+     連結：https://github.com/affaan-m/ECC
+
+[02] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 212,778 / Fork 61,719 / Issue 1,317（總熱度 275,814）
      摘要：【GitHub 專案｜TypeScript】n8n-io/n8n (★ 212489) Fair-code workflow automation platform with native AI capabilities. Combine…
      連結：https://github.com/n8n-io/n8n
 
-[02] [GitHub] [Claude Code / Cowork] @JuliusBrussee ｜ ★ 123,738 / Fork 7,242 / Issue 123（總熱度 131,103）
+[03] [GitHub] [Claude Code / Cowork] @JuliusBrussee ｜ ★ 124,234 / Fork 7,281 / Issue 123（總熱度 131,638）
      摘要：【GitHub 專案｜Go】JuliusBrussee/caveman (★ 123722) why use many token when few token do trick. Skill + local proxy for codi…
      連結：https://github.com/JuliusBrussee/caveman
 
-[03] [GitHub] [Google Antigravity] @headroomlabs-ai ｜ ★ 81,162 / Fork 6,380 / Issue 352（總熱度 87,894）
+[04] [GitHub] [Google Antigravity] @punkpeye ｜ ★ 98,708 / Fork 21,385 / Issue 5,715（總熱度 125,808）
+     摘要：【GitHub 專案｜Multi】punkpeye/awesome-mcp-servers (★ 98656) A collection of MCP servers.
+     連結：https://github.com/punkpeye/awesome-mcp-servers
+
+[05] [GitHub] [Google Antigravity] @koala73 ｜ ★ 91,394 / Fork 14,210 / Issue 331（總熱度 105,935）
+     摘要：【GitHub 專案｜TypeScript】koala73/worldmonitor (★ 91394) Open-source real-time global intelligence dashboard, REST API, and…
+     連結：https://github.com/koala73/worldmonitor
+
+[06] [GitHub] [Claude Code / Cowork] @OpenMontageInc ｜ ★ 84,916 / Fork 11,596 / Issue 364（總熱度 96,876）
+     摘要：【GitHub 專案｜Python】OpenMontageInc/OpenMontage (★ 84298) World's first open-source, agentic video production system. 12 p…
+     連結：https://github.com/OpenMontageInc/OpenMontage
+
+[07] [GitHub] [Google Antigravity] @headroomlabs-ai ｜ ★ 81,276 / Fork 6,397 / Issue 352（總熱度 88,025）
      摘要：【GitHub 專案｜Python】headroomlabs-ai/headroom (★ 81156) Compress tool outputs, logs, files, and RAG chunks before they rea…
      連結：https://github.com/headroomlabs-ai/headroom
 
-[04] [GitHub] [Google Antigravity] @colbymchenry ｜ ★ 79,187 / Fork 5,285 / Issue 244（總熱度 84,716）
+[08] [GitHub] [Google Antigravity] @colbymchenry ｜ ★ 79,361 / Fork 5,306 / Issue 244（總熱度 84,911）
      摘要：【GitHub 專案｜TypeScript】colbymchenry/codegraph (★ 79178) Pre-indexed code knowledge graph, auto syncs on code changes, fo…
      連結：https://github.com/colbymchenry/codegraph
 
-[05] [GitHub] [Claude Code / Cowork] @hesreallyhim ｜ ★ 59,062 / Fork 5,035 / Issue 1,349（總熱度 65,446）
-     摘要：【GitHub 專案｜Python】hesreallyhim/awesome-claude-code (★ 59056) A hand-picked collection of the finest of resources for th…
-     連結：https://github.com/hesreallyhim/awesome-claude-code
+[09] [GitHub] [Claude Code / Cowork] @coreyhaines31 ｜ ★ 63,816 / Fork 9,307 / Issue 97（總熱度 73,220）
+     摘要：【GitHub 專案｜JavaScript】coreyhaines31/marketingskills (★ 63438) Marketing skills for Claude Code and AI agents. CRO, copy…
+     連結：https://github.com/coreyhaines31/marketingskills
 
-[06] [GitHub] [Gemini Canvas / GAS] @LibreChat-AI ｜ ★ 47,656 / Fork 9,835 / Issue 1,095（總熱度 58,586）
-     摘要：【GitHub 專案｜TypeScript】LibreChat-AI/LibreChat (★ 47656) Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek,…
-     連結：https://github.com/LibreChat-AI/LibreChat
-
-[07] [GitHub] [Claude Code / Cowork] @sickn33 ｜ ★ 50,565 / Fork 7,333 / Issue 17（總熱度 57,915）
-     摘要：【GitHub 專案｜Python】sickn33/agentic-awesome-skills (★ 50562) 3,000+ reusable AI agent skills for Claude Code, Codex, Curs…
-     連結：https://github.com/sickn33/agentic-awesome-skills
-
-[08] [GitHub] [Google Antigravity] @wshobson ｜ ★ 43,067 / Fork 4,572 / Issue 13（總熱度 47,652）
-     摘要：【GitHub 專案｜Python】wshobson/agents (★ 43064) Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, O…
-     連結：https://github.com/wshobson/agents
-
-[09] [GitHub] [Claude Code / Cowork] @DayuanJiang ｜ ★ 37,248 / Fork 3,846 / Issue 29（總熱度 41,123）
-     摘要：【GitHub 專案｜TypeScript】DayuanJiang/next-ai-draw-io (★ 37243) Draw and edit draw.io diagrams by chatting with an AI. Web…
-     連結：https://github.com/DayuanJiang/next-ai-draw-io
-
-[10] [GitHub] [Google Antigravity] @github ｜ ★ 34,853 / Fork 5,457 / Issue 494（總熱度 40,804）
-     摘要：【GitHub 專案｜Go】github/github-mcp-server (★ 34852) GitHub's official MCP Server
-     連結：https://github.com/github/github-mcp-server
+[10] [GitHub] [Google Antigravity] @microsoft ｜ ★ 40,396 / Fork 3,526 / Issue 5（總熱度 43,927）
+     摘要：【GitHub 專案｜TypeScript】microsoft/playwright-mcp (★ 40314) Playwright MCP server
+     連結：https://github.com/microsoft/playwright-mcp
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 313,079) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 314,578) ｜ Claude Code / Cowork [今日活躍]
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
-[2] n8n-io/n8n (★ 212,499) ｜ n8n / Make 自動化 [今日活躍]
+[2] n8n-io/n8n (★ 212,778) ｜ n8n / Make 自動化 [今日活躍]
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
-[3] Graphify-Labs/graphify (★ 155,058) ｜ Claude Code / Cowork
+[3] Graphify-Labs/graphify (★ 155,894) ｜ Claude Code / Cowork
     功能：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify sk…
     連結：https://github.com/Graphify-Labs/graphify
 
-[4] JuliusBrussee/caveman (★ 123,738) ｜ Claude Code / Cowork [今日活躍]
+[4] JuliusBrussee/caveman (★ 124,234) ｜ Claude Code / Cowork [今日活躍]
     功能：why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool o…
     連結：https://github.com/JuliusBrussee/caveman
 
-[5] addyosmani/agent-skills (★ 121,391) ｜ Google Antigravity
+[5] addyosmani/agent-skills (★ 121,869) ｜ Google Antigravity
     功能：Production-grade engineering skills for AI coding agents.
     連結：https://github.com/addyosmani/agent-skills
