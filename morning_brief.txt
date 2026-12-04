@@ -1,83 +1,83 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-04
-資料更新時間：2026-12-04 00:00:03
-資料庫總筆數：921 筆
-今日新增總數：76 筆（Threads: 42 ｜ Reddit: 31 ｜ GitHub: 3 ｜ PTT: 0）
+基準日期　　：2026-12-05
+資料更新時間：2026-12-05 00:00:02
+資料庫總筆數：986 筆
+今日新增總數：66 筆（Threads: 40 ｜ Reddit: 25 ｜ GitHub: 1 ｜ PTT: 0）
 
 --------------------------------------------------------------------
 一、6 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. n8n / Make 自動化         ｜ 今日新增 +22 篇 ｜ 累計 166 篇 ｜ 總熱度 463,508
-  2. Gemini Canvas / GAS    ｜ 今日新增 +18 篇 ｜ 累計 193 篇 ｜ 總熱度 90,847
-  3. Claude Code / Cowork   ｜ 今日新增 +16 篇 ｜ 累計 242 篇 ｜ 總熱度 1,499,557
-  4. Google Antigravity     ｜ 今日新增 +14 篇 ｜ 累計 212 篇 ｜ 總熱度 1,147,752
-  5. Cursor / Vibe Coding   ｜ 今日新增 + 4 篇 ｜ 累計  67 篇 ｜ 總熱度 17,772
-  6. Google NotebookLM      ｜ 今日新增 + 2 篇 ｜ 累計  41 篇 ｜ 總熱度 32,999
+  1. Claude Code / Cowork   ｜ 今日新增 +19 篇 ｜ 累計 261 篇 ｜ 總熱度 1,531,977
+  2. Gemini Canvas / GAS    ｜ 今日新增 +19 篇 ｜ 累計 212 篇 ｜ 總熱度 106,958
+  3. Google Antigravity     ｜ 今日新增 +14 篇 ｜ 累計 226 篇 ｜ 總熱度 1,150,443
+  4. n8n / Make 自動化         ｜ 今日新增 + 9 篇 ｜ 累計 174 篇 ｜ 總熱度 469,818
+  5. Cursor / Vibe Coding   ｜ 今日新增 + 4 篇 ｜ 累計  71 篇 ｜ 總熱度 20,234
+  6. Google NotebookLM      ｜ 今日新增 + 1 篇 ｜ 累計  42 篇 ｜ 總熱度 37,542
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 213,003 / Fork 61,739 / Issue 1,317（總熱度 276,059）
+[01] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 213,108 / Fork 61,744 / Issue 1,317（總熱度 276,169）
      摘要：【GitHub 專案｜TypeScript】n8n-io/n8n (★ 212489) Fair-code workflow automation platform with native AI capabilities. Combine…
      連結：https://github.com/n8n-io/n8n
 
-[02] [GitHub] [n8n / Make 自動化] @windmill-labs ｜ ★ 18,967 / Fork 1,182 / Issue 865（總熱度 21,014）
-     摘要：【GitHub 專案｜Rust】windmill-labs/windmill (★ 18771) Code-first platform for workflows, apps and AI agents, on the fastest…
-     連結：https://github.com/windmill-labs/windmill
+[02] [Threads] [Gemini Canvas / GAS] @base_ai_agent ｜ 讚/Score 1,954 / 轉發 156 / 留言 5,691（總熱度 7,801）
+     摘要：2026-1-5 做 IG 最痛苦的不是剪片，是想企劃。 每天刷對手帳號、抄筆記、分析數據... 兩小時就沒了。 我開發了一套 「IG 爆款自動化分析儀」： 1️⃣ 自動抓取你追蹤的標竿帳號最近熱門 Reels 2️⃣ Gemini AI…
+     連結：https://www.threads.net/@base_ai_agent/post/DTIYtaDjZTv
 
-[03] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 1,872 / Fork 4,276 / Issue 58（總熱度 6,206）
-     摘要：【GitHub 專案｜Multi】n8n-io/n8n-docs (★ 1867) Documentation for n8n, a fair-code licensed automation tool with a free commu…
-     連結：https://github.com/n8n-io/n8n-docs
+[03] [Threads] [Claude Code / Cowork] @bibi._.0614 ｜ 讚/Score 3,869 / 轉發 412 / 留言 3,415（總熱度 7,696）
+     摘要：2026-3-29 測試了一下昨天做出來的「設計部門」Skill 只是去上個廁所的時間，Claude 就已經自動幫我完成一整套懶人包 產出的檔案都可以直接在 Illustrator 裡編輯；就算平常沒有在用以拉，也能直接串接 Canva…
+     連結：https://www.threads.net/@bibi._.0614/post/DWdf5LckT14
 
-[04] [Threads] [Claude Code / Cowork] @hellonecole ｜ 讚/Score 3,298 / 轉發 298 / 留言 854（總熱度 4,450）
-     摘要：2026-3-28 我可以看看你用 Claude 代码构建的链接吗？让我惊呆了 3,298 1,163
-     連結：https://www.threads.net/@hellonecole/post/DWZfs0ClO8N
+[04] [Threads] [Claude Code / Cowork] @noza_2412 ｜ 讚/Score 5,661 / 轉發 943 / 留言 476（總熱度 7,080）
+     摘要：2026-11-9 我正在懇求你 有人能解釋一下如何使用 Claude 編輯視頻嗎？ 請不要發送 Telegram 的連結，請不要說「透過我的個人簡介中的連結獲得提示」，也不要提供購買課程的優惠！😅 這裡有沒有願意分享一份簡單的逐步指南的…
+     連結：https://www.threads.net/@noza_2412/post/DfgybK1iHzb
 
-[05] [Threads] [Google Antigravity] @jiach.z ｜ 讚/Score 3,454 / 轉發 15 / 留言 168（總熱度 3,637）
-     摘要：2026-6-13 166.09GB... 你在做什麼 ChatGPT？ @openai 3,454
-     連結：https://www.threads.net/@jiach.z/post/DZgimjCDa1m
+[05] [Threads] [Google NotebookLM] @aiwithjainam ｜ 讚/Score 3,646 / 轉發 881 / 留言 16（總熱度 4,543）
+     摘要：2026-5-1 谷歌悄然向学生提供了一份免费的考试生成器。 它叫NotebookLM。 上传你的讲座笔记、PDF文件或教科书章节。 然后让它像你的教授那样测试你。 以下是10个提示，用于从你的笔记中创建模拟考试： 3,646 1,300
+     連結：https://www.threads.net/@aiwithjainam/post/DXzKidggjXK
 
-[06] [Threads] [Claude Code / Cowork] @saku_ideas ｜ 讚/Score 2,791 / 轉發 350 / 留言 211（總熱度 3,352）
-     摘要：2026-2-12 分享一下現在寫程式的方式： - 打開claude - 跟他說我想要做什麼，請他提問確認需求 - 回答他的問題 - 請他一個plan - 確認plan ok (或是直接假設他ok) - 請他開始做
-     連結：https://www.threads.net/@saku_ideas/post/DUqVv9ekptH
+[06] [Threads] [Gemini Canvas / GAS] @thestackagen ｜ 讚/Score 3,601 / 轉發 398 / 留言 97（總熱度 4,096）
+     摘要：AI 2026-10-31 Adobe 之後，現在是 CapCut 🔥 GitHub 上有人建造了一個免費的 CapCut。沒有水印，沒有帳戶，沒有付費門檻。 這款應用程式適用於 Windows、Mac、Linux 和 Android。即…
+     連結：https://www.threads.net/@thestackagen/post/DfJtGKTFhix
 
-[07] [Threads] [Google NotebookLM] @riventa.co ｜ 讚/Score 1,569 / 轉發 525 / 留言 9（總熱度 2,103）
-     摘要：2026-8-25 NotebookLM + 正確的提示可以將無聊的文件轉化為清晰、設計師級別的演示。 20 個實用提示，幫助您構建、簡化、視覺化和打磨您的幻燈片。保存這個提示，為您的下一次演示做好準備。🚀 #NotebookLM #AI…
-     連結：https://www.threads.net/@riventa.co/post/Dcc2i0sjAeb
+[07] [Threads] [n8n / Make 自動化] @yuaanlin ｜ 讚/Score 2,712 / 轉發 484 / 留言 50（總熱度 3,246）
+     摘要：N8N 2025-9-2 剛剛滑 Threads 滑到一篇有人在問如何免費自部署 n8n 我今天直接拍一個兩分鐘教學影片教大家如何用 Zeabur 部署 1. 完全免費 2. 不用輸入信用卡 3. 服務不會自動休眠 4. 不需要自己花錢買…
+     連結：https://www.threads.net/@yuaanlin/post/DOEdPsRjRkM
 
-[08] [Threads] [Gemini Canvas / GAS] @ethan.fan.23 ｜ 讚/Score 1,606 / 轉發 47 / 留言 103（總熱度 1,756）
-     摘要：2026-8-13 用完Gemini繃不住了 1,606
-     連結：https://www.threads.net/@ethan.fan.23/post/Db-yGnaCRKi
+[08] [Threads] [Claude Code / Cowork] @yuaanlin ｜ 讚/Score 2,326 / 轉發 418 / 留言 127（總熱度 2,871）
+     摘要：2026-3-8 【一篇文章看懂什麼是 API、GUI、Browser Use、CLI、MCP、Skills 等 AI 時代大家都應該稍微瞭解的各種技術名詞 🧑‍💻】 前天剛好和一些創業者前輩聊天聊到，發現這些技術名詞如果不是像我們天天使…
+     連結：https://www.threads.net/@yuaanlin/post/DVnQMeGAfsj
 
-[09] [Threads] [Gemini Canvas / GAS] @uttamm_gupta ｜ 讚/Score 1,363 / 轉發 319 / 留言 65（總熱度 1,747）
-     摘要：2026-5-4 再見 CAPCUT。 我在6分鐘內用這個編輯了一個完整的視頻。 Google Gemini剛剛替換了我的整個編輯流程。 沒有時間表、剪輯或過度工作。 只有提示。 我今天測試了這個： 創作 → 編輯 → 實現。完成。
-     連結：https://www.threads.net/@uttamm_gupta/post/DX6Kw9qDVui
+[09] [Threads] [Claude Code / Cowork] @aiwithanju ｜ 讚/Score 1,097 / 轉發 311 / 留言 1,272（總熱度 2,680）
+     摘要：2026-6-28 所有付費課程（首 4500 人免費） 付費課程 免費（第 1 部分） 1. 人工智能 2. 機器學習 3. 提示工程 4. Claude,Chatgpt,Grok 5. 資料分析
+     連結：https://www.threads.net/@aiwithanju/post/DaGMfShCYRM
 
-[10] [Threads] [Claude Code / Cowork] @lin__photograph ｜ 讚/Score 1,248 / 轉發 191 / 留言 69（總熱度 1,508）
-     摘要：Claude Code 2026-3-3 Claude code 做影片 真是舒服，從此不用再一張張生圖、生影片 1,248 1,331
-     連結：https://www.threads.net/@lin__photograph/post/DVarfu7Ewgs
+[10] [Threads] [n8n / Make 自動化] @gyozalab ｜ 讚/Score 1,774 / 轉發 234 / 留言 120（總熱度 2,128）
+     摘要：2026-6-23 政府補助免費 AI 課，四天上完 結論：免費的，值得 😎 我是上導入n8n的課程 🥟 從自動化導入理論到 n8n 自動化實作 🥟 部署地端 n8n + Ollama ，電腦要夠力 😂 🥟 最後一天交 AI 導入企劃書作…
+     連結：https://www.threads.net/@gyozalab/post/DZ7mNn3lA8N
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 315,698) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 316,379) ｜ Claude Code / Cowork
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
-[2] n8n-io/n8n (★ 213,003) ｜ n8n / Make 自動化 [今日活躍]
+[2] n8n-io/n8n (★ 213,108) ｜ n8n / Make 自動化 [今日活躍]
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
-[3] Graphify-Labs/graphify (★ 156,565) ｜ Claude Code / Cowork
+[3] Graphify-Labs/graphify (★ 156,971) ｜ Claude Code / Cowork
     功能：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify sk…
     連結：https://github.com/Graphify-Labs/graphify
 
-[4] JuliusBrussee/caveman (★ 124,628) ｜ Claude Code / Cowork
+[4] JuliusBrussee/caveman (★ 124,857) ｜ Claude Code / Cowork
     功能：why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool o…
     連結：https://github.com/JuliusBrussee/caveman
 
-[5] addyosmani/agent-skills (★ 122,356) ｜ Google Antigravity
+[5] addyosmani/agent-skills (★ 122,590) ｜ Google Antigravity
     功能：Production-grade engineering skills for AI coding agents.
     連結：https://github.com/addyosmani/agent-skills
