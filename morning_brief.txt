@@ -1,68 +1,68 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-06
-資料更新時間：2026-12-06 00:00:02
-資料庫總筆數：1,053 筆
-今日新增總數：67 筆（Threads: 31 ｜ Reddit: 36 ｜ GitHub: 0 ｜ PTT: 0）
+基準日期　　：2026-12-07
+資料更新時間：2026-12-07 00:00:02
+資料庫總筆數：1,117 筆
+今日新增總數：65 筆（Threads: 30 ｜ Reddit: 34 ｜ GitHub: 1 ｜ PTT: 0）
 
 --------------------------------------------------------------------
 一、6 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. Claude Code / Cowork   ｜ 今日新增 +18 篇 ｜ 累計 279 篇 ｜ 總熱度 1,545,151
-  2. n8n / Make 自動化         ｜ 今日新增 +18 篇 ｜ 累計 192 篇 ｜ 總熱度 470,219
-  3. Gemini Canvas / GAS    ｜ 今日新增 +15 篇 ｜ 累計 227 篇 ｜ 總熱度 108,076
-  4. Google Antigravity     ｜ 今日新增 +10 篇 ｜ 累計 236 篇 ｜ 總熱度 1,152,208
-  5. Cursor / Vibe Coding   ｜ 今日新增 + 4 篇 ｜ 累計  75 篇 ｜ 總熱度 20,766
-  6. Google NotebookLM      ｜ 今日新增 + 2 篇 ｜ 累計  44 篇 ｜ 總熱度 39,571
+  1. n8n / Make 自動化         ｜ 今日新增 +27 篇 ｜ 累計 219 篇 ｜ 總熱度 471,503
+  2. Google Antigravity     ｜ 今日新增 +13 篇 ｜ 累計 248 篇 ｜ 總熱度 1,155,548
+  3. Gemini Canvas / GAS    ｜ 今日新增 +13 篇 ｜ 累計 240 篇 ｜ 總熱度 108,807
+  4. Claude Code / Cowork   ｜ 今日新增 + 9 篇 ｜ 累計 288 篇 ｜ 總熱度 1,549,589
+  5. Google NotebookLM      ｜ 今日新增 + 2 篇 ｜ 累計  46 篇 ｜ 總熱度 41,339
+  6. Cursor / Vibe Coding   ｜ 今日新增 + 1 篇 ｜ 累計  76 篇 ｜ 總熱度 21,018
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [Threads] [Claude Code / Cowork] @moth.ai ｜ 讚/Score 6,400 / 轉發 329 / 留言 119（總熱度 6,848）
-     摘要：2026-3-31 史上最諷刺的工程事故，今天發生了。 Anthropic——那個最強調「AI 安全」的公司——意外把 Claude Code 的完整原始碼公開在 npm registry，起因只是一個沒刪掉的 .map 檔。 512,0…
-     連結：https://www.threads.net/@moth.ai/post/DWjTHQIkqQ9
+[01] [GitHub] [Google Antigravity] @koala73 ｜ ★ 91,550 / Fork 14,237 / Issue 331（總熱度 106,118）
+     摘要：【GitHub 專案｜TypeScript】koala73/worldmonitor (★ 91394) Open-source real-time global intelligence dashboard, REST API, and…
+     連結：https://github.com/koala73/worldmonitor
 
-[02] [Threads] [Claude Code / Cowork] @claude.prompter ｜ 讚/Score 1,779 / 轉發 141 / 留言 17（總熱度 1,937）
-     摘要：2026-6-11 🚨 突發新聞：Claude 有一個名為 Life Design Mode 的功能。你可以使用它來設計你整個生活，就像一個執行者教練一樣。 以下是 6 個提示來訪問它： 1,779
-     連結：https://www.threads.net/@claude.prompter/post/DZbpWvlCEK5
+[02] [Threads] [Google NotebookLM] @google ｜ 讚/Score 1,270 / 轉發 103 / 留言 43（總熱度 1,416）
+     摘要：AI Threads 2026-7-17 NotebookLM 現在是 Gemini Notebook ✨📓 這是您熟悉且喜愛的同一款獨立產品，只是以一個新的名稱而已。 Gemini Notebook 仍然是您首選的研究工具，但現在它將在…
+     連結：https://www.threads.net/@google/post/Da3OAlokSbW
 
-[03] [Threads] [Google NotebookLM] @hrswatigupta_official ｜ 讚/Score 1,374 / 轉發 349 / 留言 13（總熱度 1,736）
-     摘要：2026-7-24 🚨 突發新聞：NotebookLM 現在可以將您的講義筆記轉化為一個了解您課程的個人導師。免費。 以下是8個提示，讓您更聰明地學習並更快通過： 1,374
-     連結：https://www.threads.net/@hrswatigupta_official/post/DbJokuFEvR_
+[03] [Threads] [Google Antigravity] @rowancheung ｜ 讚/Score 790 / 轉發 44 / 留言 92（總熱度 926）
+     摘要：Meta、Google、OpenAI、Anthropic 和 Nvidia 在過去 48 小時內發布了大量 AI 公佈。 這裡有關於目前 AI 的所有消息：
+     連結：https://www.threads.net/@rowancheung/post/DgbDLraD7GR
 
-[04] [Threads] [Claude Code / Cowork] @yudhaharsanto ｜ 讚/Score 589 / 轉發 44 / 留言 55（總熱度 688）
-     摘要：AI Threads Claude Pro ❌ Claude Free ✅
-     連結：https://www.threads.net/@yudhaharsanto/post/DgeSf35EvxB
+[04] [Threads] [n8n / Make 自動化] @wens_dayyyy_study ｜ 讚/Score 519 / 轉發 46 / 留言 50（總熱度 615）
+     摘要：N8N 2025-4-28 我不可能真的用 n8n 做出來了… IG 貼文自動回覆工具！！！！ 有了這個真的不需要 Manychat 了🔥🔥🔥 對個人工作者來說每個月可以省掉好幾百的成本💰 我真的開心到要發瘋🤩🤩🤩🤩 流程其實很簡單
+     連結：https://www.threads.net/@wens_dayyyy_study/post/DI_snayBLbv
 
-[05] [Threads] [Claude Code / Cowork] @zabihullahatal ｜ 讚/Score 465 / 轉發 44 / 留言 17（總熱度 526）
-     摘要：🚨 Anthropic 提供免費的程式程式來成為 Claude 認證開發者。 這裡有你需要的一切，讓你可以開始。 這包括 Anthropic 的官方課程、文檔、開發者工具和認證準備材料，幫助開發者建立這些技能。 一個完整的路線圖：🧵
-     連結：https://www.threads.net/@zabihullahatal/post/DgfDgL_kXEp
+[05] [Threads] [Gemini Canvas / GAS] @jaimintf ｜ 讚/Score 438 / 轉發 29 / 留言 14（總熱度 481）
+     摘要：UIUX Design 2026-9-6 如果你的应用程序看起来像左边的，那你做错了。 我用了同样的提示。同样的模型。 右边的那个使用了appllama mcp + skills 提示 ↓
+     連結：https://www.threads.net/@jaimintf/post/Dc84zVND79r
 
-[06] [Threads] [Gemini Canvas / GAS] @snarkygoblin092 ｜ 讚/Score 286 / 轉發 13 / 留言 143（總熱度 442）
-     摘要：iOS Apps 2026-10-31 我已經受夠了在 IOS 上沒有一個好的鍵盤，沒有 AI 特點和公司偷走我的數據。 我使用過最好的鍵盤是 GBoard，但它已經 4 年沒有更新。 本地 IOS 的鍵盤在匈牙利語中無法使用（我的母語）…
-     連結：https://www.threads.net/@snarkygoblin092/post/DfJ54x_DX0i
+[06] [Threads] [Google Antigravity] @google ｜ 讚/Score 414 / 轉發 32 / 留言 34（總熱度 480）
+     摘要：AI Threads 2026-8-18 一個提示 → 你的下一個登陸頁面 💻✨ 我們將 Gemini 3.7 Flash 和 Nano Banana 和 Omni 與 Google Antigravity 合作，建立一個互動式的登陸頁面…
+     連結：https://www.threads.net/@google/post/DcJerTXEUTo
 
-[07] [Threads] [Gemini Canvas / GAS] @outsider.fish ｜ 讚/Score 255 / 轉發 39 / 留言 31（總熱度 325）
-     摘要：2025-6-15 前陣子接手同事工作後，腦中一直在思考：這些工作流程，有沒有可能更有效率？ 看到有人說Google Apps Script是很神奇的小工具，能自動化很多重覆工作； 好奇想問問大家🙋🏻‍♀️ 曾經用Google Apps…
-     連結：https://www.threads.net/@outsider.fish/post/DK7BhcKyb5_
+[07] [Threads] [Google NotebookLM] @alicekeeler ｜ 讚/Score 263 / 轉發 71 / 留言 17（總熱度 351）
+     摘要：2026-6-16 我在NotebookLM中製作了這些簡報幻燈片。 我已將它們保存到Google Keep note的指示中，以便幫助我 a) 控制出來的效果 b) 每次製作簡報時都能保持一致的設計
+     連結：https://www.threads.net/@alicekeeler/post/DZnoGswmewh
 
-[08] [Threads] [Gemini Canvas / GAS] @_sahiltech ｜ 讚/Score 191 / 轉發 13 / 留言 93（總熱度 297）
-     摘要：Tech Threads 2026-10-12 我試過多個支出追蹤應用程式，但一直忘記記錄我的支出。😭 所以我自己建造了一個：Zeno — 一個可以自動追蹤所有東西，並顯示我的錢花在哪裡。💸 AI 內容
-     連結：https://www.threads.net/@_sahiltech/post/DeY7NOaEmGK
+[08] [Threads] [Claude Code / Cowork] @eshumarneedi ｜ 讚/Score 164 / 轉發 5 / 留言 137（總熱度 306）
+     摘要：2026-11-22 使用 Claude Duet / Muse / Dots / Instinct 的人：請說出在過去 24 小時內它為您做的事情。這不是一般的聊天機器人能做的事情。期待您的回應。
+     連結：https://www.threads.net/@eshumarneedi/post/DgBZM29ka8w
 
-[09] [Threads] [Google NotebookLM] @keloshiogwemue ｜ 讚/Score 158 / 轉發 34 / 留言 101（總熱度 293）
-     摘要：2026-3-27 🚨重大消息：NotebookLM剛剛改變了課程的建立方式，永遠不變 如果你是教師、學生或任何創建教育內容的人，請停止滾動。 以下是頂級大學使用的工作流程： 步驟1 — 點擊NotebookLM 前往notebooklm…
-     連結：https://www.threads.net/@keloshiogwemue/post/DWYcjjICHNJ
+[09] [Threads] [Claude Code / Cowork] @noclipepe ｜ 讚/Score 264 / 轉發 4 / 留言 36（總熱度 304）
+     摘要：2026-10-2 GOOGLE 的 Argon 甚至都沒有在 OPUS 5 的水平上 💀 Gemini 4 Argon 對 Claude Opus 5. Gemini 創造了一片明亮的森林和一個不錯的 Jeep。 Opus 帶來了泥濘的…
+     連結：https://www.threads.net/@noclipepe/post/Dd-FKF8EafS
 
-[10] [Threads] [Claude Code / Cowork] @adamdittrichone ｜ 讚/Score 203 / 轉發 32 / 留言 19（總熱度 254）
-     摘要：2026-5-14 Only Way to Use Claude Unlimited 1. Open Claude, go to Settings
-     連結：https://www.threads.net/@adamdittrichone/post/DYUX3zfjyri
+[10] [Threads] [Claude Code / Cowork] @notsotanmay ｜ 讚/Score 269 / 轉發 9 / 留言 15（總熱度 293）
+     摘要：2026-11-15 愚蠢的提示： 如果你在 20 美元的 claude 計劃中： 不要碰 fable 5.2
+     連結：https://www.threads.net/@notsotanmay/post/DfwsrgbDA4-
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 316,916) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 317,492) ｜ Claude Code / Cowork
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
@@ -70,14 +70,14 @@
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
-[3] Graphify-Labs/graphify (★ 157,326) ｜ Claude Code / Cowork
+[3] Graphify-Labs/graphify (★ 157,688) ｜ Claude Code / Cowork
     功能：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify sk…
     連結：https://github.com/Graphify-Labs/graphify
 
-[4] JuliusBrussee/caveman (★ 125,023) ｜ Claude Code / Cowork
+[4] JuliusBrussee/caveman (★ 125,204) ｜ Claude Code / Cowork
     功能：why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool o…
     連結：https://github.com/JuliusBrussee/caveman
 
-[5] addyosmani/agent-skills (★ 122,824) ｜ Google Antigravity
+[5] addyosmani/agent-skills (★ 122,993) ｜ Google Antigravity
     功能：Production-grade engineering skills for AI coding agents.
     連結：https://github.com/addyosmani/agent-skills
