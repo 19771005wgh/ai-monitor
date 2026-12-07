@@ -1,83 +1,83 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-07
-資料更新時間：2026-12-07 00:00:02
-資料庫總筆數：1,117 筆
-今日新增總數：65 筆（Threads: 30 ｜ Reddit: 34 ｜ GitHub: 1 ｜ PTT: 0）
+基準日期　　：2026-12-08
+資料更新時間：2026-12-08 00:00:02
+資料庫總筆數：1,172 筆
+今日新增總數：59 筆（Threads: 40 ｜ Reddit: 13 ｜ GitHub: 6 ｜ PTT: 0）
 
 --------------------------------------------------------------------
 一、6 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. n8n / Make 自動化         ｜ 今日新增 +27 篇 ｜ 累計 219 篇 ｜ 總熱度 471,503
-  2. Google Antigravity     ｜ 今日新增 +13 篇 ｜ 累計 248 篇 ｜ 總熱度 1,155,548
-  3. Gemini Canvas / GAS    ｜ 今日新增 +13 篇 ｜ 累計 240 篇 ｜ 總熱度 108,807
-  4. Claude Code / Cowork   ｜ 今日新增 + 9 篇 ｜ 累計 288 篇 ｜ 總熱度 1,549,589
-  5. Google NotebookLM      ｜ 今日新增 + 2 篇 ｜ 累計  46 篇 ｜ 總熱度 41,339
-  6. Cursor / Vibe Coding   ｜ 今日新增 + 1 篇 ｜ 累計  76 篇 ｜ 總熱度 21,018
+  1. n8n / Make 自動化         ｜ 今日新增 +18 篇 ｜ 累計 235 篇 ｜ 總熱度 482,152
+  2. Gemini Canvas / GAS    ｜ 今日新增 +18 篇 ｜ 累計 258 篇 ｜ 總熱度 109,847
+  3. Claude Code / Cowork   ｜ 今日新增 +12 篇 ｜ 累計 299 篇 ｜ 總熱度 1,566,520
+  4. Google Antigravity     ｜ 今日新增 + 6 篇 ｜ 累計 253 篇 ｜ 總熱度 1,227,356
+  5. Cursor / Vibe Coding   ｜ 今日新增 + 4 篇 ｜ 累計  80 篇 ｜ 總熱度 21,339
+  6. Google NotebookLM      ｜ 今日新增 + 1 篇 ｜ 累計  47 篇 ｜ 總熱度 41,473
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [GitHub] [Google Antigravity] @koala73 ｜ ★ 91,550 / Fork 14,237 / Issue 331（總熱度 106,118）
+[01] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 213,387 / Fork 61,777 / Issue 1,317（總熱度 276,481）
+     摘要：【GitHub 專案｜TypeScript】n8n-io/n8n (★ 212489) Fair-code workflow automation platform with native AI capabilities. Combine…
+     連結：https://github.com/n8n-io/n8n
+
+[02] [GitHub] [Claude Code / Cowork] @tt-a1i ｜ ★ 105,079 / Fork 7,205 / Issue 362（總熱度 112,646）
+     摘要：【GitHub 專案｜JavaScript】tt-a1i/archify (★ 101471) Turn any idea, plan, or codebase into an interactive diagram or one-pag…
+     連結：https://github.com/tt-a1i/archify
+
+[03] [GitHub] [Google Antigravity] @koala73 ｜ ★ 91,588 / Fork 14,246 / Issue 331（總熱度 106,165）
      摘要：【GitHub 專案｜TypeScript】koala73/worldmonitor (★ 91394) Open-source real-time global intelligence dashboard, REST API, and…
      連結：https://github.com/koala73/worldmonitor
 
-[02] [Threads] [Google NotebookLM] @google ｜ 讚/Score 1,270 / 轉發 103 / 留言 43（總熱度 1,416）
-     摘要：AI Threads 2026-7-17 NotebookLM 現在是 Gemini Notebook ✨📓 這是您熟悉且喜愛的同一款獨立產品，只是以一個新的名稱而已。 Gemini Notebook 仍然是您首選的研究工具，但現在它將在…
-     連結：https://www.threads.net/@google/post/Da3OAlokSbW
+[04] [GitHub] [Google Antigravity] @multica-ai ｜ ★ 59,426 / Fork 7,830 / Issue 2,342（總熱度 69,598）
+     摘要：【GitHub 專案｜Go】multica-ai/multica (★ 59426) The team workspace for coding agents. Connect Antigravity, Claude Code, Code…
+     連結：https://github.com/multica-ai/multica
 
-[03] [Threads] [Google Antigravity] @rowancheung ｜ 讚/Score 790 / 轉發 44 / 留言 92（總熱度 926）
-     摘要：Meta、Google、OpenAI、Anthropic 和 Nvidia 在過去 48 小時內發布了大量 AI 公佈。 這裡有關於目前 AI 的所有消息：
-     連結：https://www.threads.net/@rowancheung/post/DgbDLraD7GR
+[05] [GitHub] [n8n / Make 自動化] @windmill-labs ｜ ★ 19,011 / Fork 1,192 / Issue 865（總熱度 21,068）
+     摘要：【GitHub 專案｜Rust】windmill-labs/windmill (★ 18771) Code-first platform for workflows, apps and AI agents, on the fastest…
+     連結：https://github.com/windmill-labs/windmill
 
-[04] [Threads] [n8n / Make 自動化] @wens_dayyyy_study ｜ 讚/Score 519 / 轉發 46 / 留言 50（總熱度 615）
-     摘要：N8N 2025-4-28 我不可能真的用 n8n 做出來了… IG 貼文自動回覆工具！！！！ 有了這個真的不需要 Manychat 了🔥🔥🔥 對個人工作者來說每個月可以省掉好幾百的成本💰 我真的開心到要發瘋🤩🤩🤩🤩 流程其實很簡單
-     連結：https://www.threads.net/@wens_dayyyy_study/post/DI_snayBLbv
+[06] [GitHub] [n8n / Make 自動化] @Osmantic ｜ ★ 8,119 / Fork 1,157 / Issue 856（總熱度 10,132）
+     摘要：【GitHub 專案｜Python】Osmantic/ODS (★ 8119) Local AI on your own hardware: models, chat, agents, and workflows for Linux, A…
+     連結：https://github.com/Osmantic/ODS
 
-[05] [Threads] [Gemini Canvas / GAS] @jaimintf ｜ 讚/Score 438 / 轉發 29 / 留言 14（總熱度 481）
-     摘要：UIUX Design 2026-9-6 如果你的应用程序看起来像左边的，那你做错了。 我用了同样的提示。同样的模型。 右边的那个使用了appllama mcp + skills 提示 ↓
-     連結：https://www.threads.net/@jaimintf/post/Dc84zVND79r
+[07] [Threads] [Claude Code / Cowork] @mshodiqul ｜ 讚/Score 7,221 / 轉發 209 / 留言 337（總熱度 7,767）
+     摘要：2026-1-5 claude 代码简直疯了 我对编程一无所知。零。 而且我只花了几分钟就建造了一款完全正常的 web 应用程序 http://localhost:3000/ 看看吧 7,221
+     連結：https://www.threads.net/@mshodiqul/post/DTINY7wjxTk
 
-[06] [Threads] [Google Antigravity] @google ｜ 讚/Score 414 / 轉發 32 / 留言 34（總熱度 480）
-     摘要：AI Threads 2026-8-18 一個提示 → 你的下一個登陸頁面 💻✨ 我們將 Gemini 3.7 Flash 和 Nano Banana 和 Omni 與 Google Antigravity 合作，建立一個互動式的登陸頁面…
-     連結：https://www.threads.net/@google/post/DcJerTXEUTo
+[08] [Threads] [Claude Code / Cowork] @hraness ｜ 讚/Score 2,303 / 轉發 97 / 留言 430（總熱度 2,830）
+     摘要：AI Threads 2026-9-23 我的软件工厂每天使用5-10B的代币 24x Devin SWE-2 Max 6x Codex Astra Ultra 2x Claude Code Fable Max 在 Zed 上运行，我的最…
+     連結：https://www.threads.net/@hraness/post/DdnHd2nETwS
 
-[07] [Threads] [Google NotebookLM] @alicekeeler ｜ 讚/Score 263 / 轉發 71 / 留言 17（總熱度 351）
-     摘要：2026-6-16 我在NotebookLM中製作了這些簡報幻燈片。 我已將它們保存到Google Keep note的指示中，以便幫助我 a) 控制出來的效果 b) 每次製作簡報時都能保持一致的設計
-     連結：https://www.threads.net/@alicekeeler/post/DZnoGswmewh
+[09] [Threads] [Gemini Canvas / GAS] @barneybook ｜ 讚/Score 674 / 轉發 40 / 留言 38（總熱度 752）
+     摘要：Anti Gravity Gemini 4 Neon真厲害， 一句話 七分鐘 就 搞定 用量儀表板
+     連結：https://www.threads.net/@barneybook/post/DghR5hukd8m
 
-[08] [Threads] [Claude Code / Cowork] @eshumarneedi ｜ 讚/Score 164 / 轉發 5 / 留言 137（總熱度 306）
-     摘要：2026-11-22 使用 Claude Duet / Muse / Dots / Instinct 的人：請說出在過去 24 小時內它為您做的事情。這不是一般的聊天機器人能做的事情。期待您的回應。
-     連結：https://www.threads.net/@eshumarneedi/post/DgBZM29ka8w
-
-[09] [Threads] [Claude Code / Cowork] @noclipepe ｜ 讚/Score 264 / 轉發 4 / 留言 36（總熱度 304）
-     摘要：2026-10-2 GOOGLE 的 Argon 甚至都沒有在 OPUS 5 的水平上 💀 Gemini 4 Argon 對 Claude Opus 5. Gemini 創造了一片明亮的森林和一個不錯的 Jeep。 Opus 帶來了泥濘的…
-     連結：https://www.threads.net/@noclipepe/post/Dd-FKF8EafS
-
-[10] [Threads] [Claude Code / Cowork] @notsotanmay ｜ 讚/Score 269 / 轉發 9 / 留言 15（總熱度 293）
-     摘要：2026-11-15 愚蠢的提示： 如果你在 20 美元的 claude 計劃中： 不要碰 fable 5.2
-     連結：https://www.threads.net/@notsotanmay/post/DfwsrgbDA4-
+[10] [Threads] [Claude Code / Cowork] @oliver_chi_chen ｜ 讚/Score 445 / 轉發 68 / 留言 2（總熱度 515）
+     摘要：2026-2-23 不愧是Anthropic黑客松冠軍的Skill庫，很好用啊 github.com/affaa…
+     連結：https://www.threads.net/@oliver_chi_chen/post/DVGs8cwiU8f
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 317,492) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 318,084) ｜ Claude Code / Cowork
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
-[2] n8n-io/n8n (★ 213,179) ｜ n8n / Make 自動化
+[2] n8n-io/n8n (★ 213,387) ｜ n8n / Make 自動化 [今日活躍]
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
-[3] Graphify-Labs/graphify (★ 157,688) ｜ Claude Code / Cowork
+[3] Graphify-Labs/graphify (★ 158,075) ｜ Claude Code / Cowork
     功能：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify sk…
     連結：https://github.com/Graphify-Labs/graphify
 
-[4] JuliusBrussee/caveman (★ 125,204) ｜ Claude Code / Cowork
+[4] JuliusBrussee/caveman (★ 125,394) ｜ Claude Code / Cowork
     功能：why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool o…
     連結：https://github.com/JuliusBrussee/caveman
 
-[5] addyosmani/agent-skills (★ 122,993) ｜ Google Antigravity
+[5] addyosmani/agent-skills (★ 123,231) ｜ Google Antigravity
     功能：Production-grade engineering skills for AI coding agents.
     連結：https://github.com/addyosmani/agent-skills
