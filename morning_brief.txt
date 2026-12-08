@@ -1,83 +1,83 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-08
-資料更新時間：2026-12-08 00:00:02
-資料庫總筆數：1,172 筆
-今日新增總數：59 筆（Threads: 40 ｜ Reddit: 13 ｜ GitHub: 6 ｜ PTT: 0）
+基準日期　　：2026-12-09
+資料更新時間：2026-12-09 00:00:02
+資料庫總筆數：1,232 筆
+今日新增總數：63 筆（Threads: 31 ｜ Reddit: 29 ｜ GitHub: 3 ｜ PTT: 0）
 
 --------------------------------------------------------------------
 一、6 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. n8n / Make 自動化         ｜ 今日新增 +18 篇 ｜ 累計 235 篇 ｜ 總熱度 482,152
-  2. Gemini Canvas / GAS    ｜ 今日新增 +18 篇 ｜ 累計 258 篇 ｜ 總熱度 109,847
-  3. Claude Code / Cowork   ｜ 今日新增 +12 篇 ｜ 累計 299 篇 ｜ 總熱度 1,566,520
-  4. Google Antigravity     ｜ 今日新增 + 6 篇 ｜ 累計 253 篇 ｜ 總熱度 1,227,356
-  5. Cursor / Vibe Coding   ｜ 今日新增 + 4 篇 ｜ 累計  80 篇 ｜ 總熱度 21,339
-  6. Google NotebookLM      ｜ 今日新增 + 1 篇 ｜ 累計  47 篇 ｜ 總熱度 41,473
+  1. Claude Code / Cowork   ｜ 今日新增 +17 篇 ｜ 累計 315 篇 ｜ 總熱度 1,580,613
+  2. n8n / Make 自動化         ｜ 今日新增 +17 篇 ｜ 累計 251 篇 ｜ 總熱度 483,152
+  3. Google Antigravity     ｜ 今日新增 +15 篇 ｜ 累計 267 篇 ｜ 總熱度 1,229,411
+  4. Gemini Canvas / GAS    ｜ 今日新增 +13 篇 ｜ 累計 271 篇 ｜ 總熱度 114,959
+  5. Cursor / Vibe Coding   ｜ 今日新增 + 1 篇 ｜ 累計  81 篇 ｜ 總熱度 23,042
+  6. Google NotebookLM      ｜ 今日新增 + 0 篇 ｜ 累計  47 篇 ｜ 總熱度 41,482
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 213,387 / Fork 61,777 / Issue 1,317（總熱度 276,481）
+[01] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 213,494 / Fork 61,777 / Issue 1,317（總熱度 276,588）
      摘要：【GitHub 專案｜TypeScript】n8n-io/n8n (★ 212489) Fair-code workflow automation platform with native AI capabilities. Combine…
      連結：https://github.com/n8n-io/n8n
 
-[02] [GitHub] [Claude Code / Cowork] @tt-a1i ｜ ★ 105,079 / Fork 7,205 / Issue 362（總熱度 112,646）
+[02] [GitHub] [Claude Code / Cowork] @tt-a1i ｜ ★ 106,202 / Fork 7,361 / Issue 362（總熱度 113,925）
      摘要：【GitHub 專案｜JavaScript】tt-a1i/archify (★ 101471) Turn any idea, plan, or codebase into an interactive diagram or one-pag…
      連結：https://github.com/tt-a1i/archify
 
-[03] [GitHub] [Google Antigravity] @koala73 ｜ ★ 91,588 / Fork 14,246 / Issue 331（總熱度 106,165）
-     摘要：【GitHub 專案｜TypeScript】koala73/worldmonitor (★ 91394) Open-source real-time global intelligence dashboard, REST API, and…
-     連結：https://github.com/koala73/worldmonitor
-
-[04] [GitHub] [Google Antigravity] @multica-ai ｜ ★ 59,426 / Fork 7,830 / Issue 2,342（總熱度 69,598）
+[03] [GitHub] [Google Antigravity] @multica-ai ｜ ★ 59,571 / Fork 7,840 / Issue 2,342（總熱度 69,753）
      摘要：【GitHub 專案｜Go】multica-ai/multica (★ 59426) The team workspace for coding agents. Connect Antigravity, Claude Code, Code…
      連結：https://github.com/multica-ai/multica
 
-[05] [GitHub] [n8n / Make 自動化] @windmill-labs ｜ ★ 19,011 / Fork 1,192 / Issue 865（總熱度 21,068）
-     摘要：【GitHub 專案｜Rust】windmill-labs/windmill (★ 18771) Code-first platform for workflows, apps and AI agents, on the fastest…
-     連結：https://github.com/windmill-labs/windmill
+[04] [Threads] [Gemini Canvas / GAS] @dailyprompter ｜ 讚/Score 3,766 / 轉發 489 / 留言 99（總熱度 4,354）
+     摘要：2026-11-24 Google 開啟了一個設定，讓 Gemini 可以閱讀您收到的每一個 Gmail。銀行賬單、醫療結果、您的孩子的學校電子郵件。 這適用於 1.8 億個帳戶。兩個檢查項會關掉它： 3,766 2,566
+     連結：https://www.threads.net/@dailyprompter/post/DgF6YyCkQE7
 
-[06] [GitHub] [n8n / Make 自動化] @Osmantic ｜ ★ 8,119 / Fork 1,157 / Issue 856（總熱度 10,132）
-     摘要：【GitHub 專案｜Python】Osmantic/ODS (★ 8119) Local AI on your own hardware: models, chat, agents, and workflows for Linux, A…
-     連結：https://github.com/Osmantic/ODS
+[05] [Threads] [Claude Code / Cowork] @artificial.corner ｜ 讚/Score 2,621 / 轉發 481 / 留言 81（總熱度 3,183）
+     摘要：2026-6-5 這是2026年AI工具組合值得複製的。 8個類別，每個類別一個選擇，所有實際用戶真正轉換的原因： 1. 研究 → Gemini 2. 大腦思考 → Claude 3. 應用程式的建立 → Claude Code 4. 網…
+     連結：https://www.threads.net/@artificial.corner/post/DZNEutGHI0M
 
-[07] [Threads] [Claude Code / Cowork] @mshodiqul ｜ 讚/Score 7,221 / 轉發 209 / 留言 337（總熱度 7,767）
-     摘要：2026-1-5 claude 代码简直疯了 我对编程一无所知。零。 而且我只花了几分钟就建造了一款完全正常的 web 应用程序 http://localhost:3000/ 看看吧 7,221
-     連結：https://www.threads.net/@mshodiqul/post/DTINY7wjxTk
+[06] [Threads] [Claude Code / Cowork] @brandonsmithwrick ｜ 讚/Score 1,710 / 轉發 175 / 留言 119（總熱度 2,004）
+     摘要：Career Advice 2026-3-23 Claude Cowork can apply to 50 jobs in under 30 minutes. Here's how to set it up. 1,710 1,379
+     連結：https://www.threads.net/@brandonsmithwrick/post/DWNfv3ZDc49
 
-[08] [Threads] [Claude Code / Cowork] @hraness ｜ 讚/Score 2,303 / 轉發 97 / 留言 430（總熱度 2,830）
-     摘要：AI Threads 2026-9-23 我的软件工厂每天使用5-10B的代币 24x Devin SWE-2 Max 6x Codex Astra Ultra 2x Claude Code Fable Max 在 Zed 上运行，我的最…
-     連結：https://www.threads.net/@hraness/post/DdnHd2nETwS
+[07] [Threads] [Cursor / Vibe Coding] @succi0911 ｜ 讚/Score 1,369 / 轉發 256 / 留言 72（總熱度 1,697）
+     摘要：2026-11-4 卧槽，脆蜜分享的vibecoding工作流也太顶了吧，我直接手搓成功了属于文科生的黄金时代来临了 1,369 1,039
+     連結：https://www.threads.net/@succi0911/post/DfUvDJKAYoe
 
-[09] [Threads] [Gemini Canvas / GAS] @barneybook ｜ 讚/Score 674 / 轉發 40 / 留言 38（總熱度 752）
-     摘要：Anti Gravity Gemini 4 Neon真厲害， 一句話 七分鐘 就 搞定 用量儀表板
-     連結：https://www.threads.net/@barneybook/post/DghR5hukd8m
+[08] [Threads] [Claude Code / Cowork] @jeff.barker.rei ｜ 讚/Score 1,385 / 轉發 40 / 留言 252（總熱度 1,677）
+     摘要：我的妻子很喜歡我用 Claude Code 建立的這個定制日曆。 它運行在我們收集了灰塵的舊 iPad 上，並且放在我們的廚房裡，方便使用。 它就像一扇天窗，但只需 $0 1,385
+     連結：https://www.threads.net/@jeff.barker.rei/post/DggE0bSEiXz
 
-[10] [Threads] [Claude Code / Cowork] @oliver_chi_chen ｜ 讚/Score 445 / 轉發 68 / 留言 2（總熱度 515）
-     摘要：2026-2-23 不愧是Anthropic黑客松冠軍的Skill庫，很好用啊 github.com/affaa…
-     連結：https://www.threads.net/@oliver_chi_chen/post/DVGs8cwiU8f
+[09] [Threads] [Claude Code / Cowork] @melisssaaxm ｜ 讚/Score 934 / 轉發 73 / 留言 77（總熱度 1,084）
+     摘要：大家都在用Claude編輯影片怎麼樣？請問我需要一個簡單的教學影片
+     連結：https://www.threads.net/@melisssaaxm/post/DgmChFuJd4C
+
+[10] [Threads] [n8n / Make 自動化] @slash.horse ｜ 讚/Score 626 / 轉發 88 / 留言 67（總熱度 781）
+     摘要：AI Threads 2026-9-25 原來一人公司 CEO 嘅 AI 工具箱係咁嘅🤯 指揮中心：Grok Bot（CEO 講一句，佢就叫其他工具做嘢） 收發電郵：Gmail（Grok Bot 擬好草稿，CEO 確認先發出） 文件報價：…
+     連結：https://www.threads.net/@slash.horse/post/Ddts6UVk9zf
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 318,084) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 319,213) ｜ Claude Code / Cowork
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
-[2] n8n-io/n8n (★ 213,387) ｜ n8n / Make 自動化 [今日活躍]
+[2] n8n-io/n8n (★ 213,494) ｜ n8n / Make 自動化 [今日活躍]
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
-[3] Graphify-Labs/graphify (★ 158,075) ｜ Claude Code / Cowork
+[3] Graphify-Labs/graphify (★ 158,474) ｜ Claude Code / Cowork
     功能：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify sk…
     連結：https://github.com/Graphify-Labs/graphify
 
-[4] JuliusBrussee/caveman (★ 125,394) ｜ Claude Code / Cowork
+[4] JuliusBrussee/caveman (★ 125,576) ｜ Claude Code / Cowork
     功能：why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool o…
     連結：https://github.com/JuliusBrussee/caveman
 
-[5] addyosmani/agent-skills (★ 123,231) ｜ Google Antigravity
+[5] addyosmani/agent-skills (★ 123,499) ｜ Google Antigravity
     功能：Production-grade engineering skills for AI coding agents.
     連結：https://github.com/addyosmani/agent-skills
