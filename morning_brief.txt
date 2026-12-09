@@ -1,83 +1,83 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-09
-資料更新時間：2026-12-09 00:00:02
-資料庫總筆數：1,232 筆
-今日新增總數：63 筆（Threads: 31 ｜ Reddit: 29 ｜ GitHub: 3 ｜ PTT: 0）
+基準日期　　：2026-12-10
+資料更新時間：2026-12-10 00:00:02
+資料庫總筆數：1,291 筆
+今日新增總數：60 筆（Threads: 26 ｜ Reddit: 33 ｜ GitHub: 1 ｜ PTT: 0）
 
 --------------------------------------------------------------------
 一、6 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. Claude Code / Cowork   ｜ 今日新增 +17 篇 ｜ 累計 315 篇 ｜ 總熱度 1,580,613
-  2. n8n / Make 自動化         ｜ 今日新增 +17 篇 ｜ 累計 251 篇 ｜ 總熱度 483,152
-  3. Google Antigravity     ｜ 今日新增 +15 篇 ｜ 累計 267 篇 ｜ 總熱度 1,229,411
-  4. Gemini Canvas / GAS    ｜ 今日新增 +13 篇 ｜ 累計 271 篇 ｜ 總熱度 114,959
-  5. Cursor / Vibe Coding   ｜ 今日新增 + 1 篇 ｜ 累計  81 篇 ｜ 總熱度 23,042
-  6. Google NotebookLM      ｜ 今日新增 + 0 篇 ｜ 累計  47 篇 ｜ 總熱度 41,482
+  1. n8n / Make 自動化         ｜ 今日新增 +18 篇 ｜ 累計 268 篇 ｜ 總熱度 483,407
+  2. Gemini Canvas / GAS    ｜ 今日新增 +16 篇 ｜ 累計 287 篇 ｜ 總熱度 115,903
+  3. Google Antigravity     ｜ 今日新增 +12 篇 ｜ 累計 279 篇 ｜ 總熱度 1,231,185
+  4. Claude Code / Cowork   ｜ 今日新增 +10 篇 ｜ 累計 325 篇 ｜ 總熱度 1,601,600
+  5. Google NotebookLM      ｜ 今日新增 + 2 篇 ｜ 累計  49 篇 ｜ 總熱度 42,304
+  6. Cursor / Vibe Coding   ｜ 今日新增 + 2 篇 ｜ 累計  83 篇 ｜ 總熱度 23,280
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 213,494 / Fork 61,777 / Issue 1,317（總熱度 276,588）
+[01] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 213,572 / Fork 61,785 / Issue 1,317（總熱度 276,674）
      摘要：【GitHub 專案｜TypeScript】n8n-io/n8n (★ 212489) Fair-code workflow automation platform with native AI capabilities. Combine…
      連結：https://github.com/n8n-io/n8n
 
-[02] [GitHub] [Claude Code / Cowork] @tt-a1i ｜ ★ 106,202 / Fork 7,361 / Issue 362（總熱度 113,925）
-     摘要：【GitHub 專案｜JavaScript】tt-a1i/archify (★ 101471) Turn any idea, plan, or codebase into an interactive diagram or one-pag…
-     連結：https://github.com/tt-a1i/archify
+[02] [Threads] [Claude Code / Cowork] @accountantbae ｜ 讚/Score 7,377 / 轉發 206 / 留言 532（總熱度 8,115）
+     摘要：有人能像五年級學生一樣解釋一下，為什麼 Claude 比 ChatGPT 好得多嗎？ 7,377
+     連結：https://www.threads.net/@accountantbae/post/DgpjjZ8Fr1p
 
-[03] [GitHub] [Google Antigravity] @multica-ai ｜ ★ 59,571 / Fork 7,840 / Issue 2,342（總熱度 69,753）
-     摘要：【GitHub 專案｜Go】multica-ai/multica (★ 59426) The team workspace for coding agents. Connect Antigravity, Claude Code, Code…
-     連結：https://github.com/multica-ai/multica
+[03] [Threads] [Claude Code / Cowork] @nishuldev ｜ 讚/Score 4,531 / 轉發 335 / 留言 373（總熱度 5,239）
+     摘要：Claude + Hermes + VPS + Tailscale + Obsidian + Granola + GitHub + n8n 我認為很多人仍然沒意識到他們可以用這樣的設定做些什麼。 4,531
+     連結：https://www.threads.net/@nishuldev/post/DgiKZjUkhQ-
 
-[04] [Threads] [Gemini Canvas / GAS] @dailyprompter ｜ 讚/Score 3,766 / 轉發 489 / 留言 99（總熱度 4,354）
-     摘要：2026-11-24 Google 開啟了一個設定，讓 Gemini 可以閱讀您收到的每一個 Gmail。銀行賬單、醫療結果、您的孩子的學校電子郵件。 這適用於 1.8 億個帳戶。兩個檢查項會關掉它： 3,766 2,566
-     連結：https://www.threads.net/@dailyprompter/post/DgF6YyCkQE7
+[04] [Threads] [Claude Code / Cowork] @msteetalk ｜ 讚/Score 1,777 / 轉發 56 / 留言 142（總熱度 1,975）
+     摘要：Claude 你們都在怎麼做這些可愛的克勞德儀表板？我先在這裡問你們，然後再去YouTube上看 😭 1,777
+     連結：https://www.threads.net/@msteetalk/post/Dgphm_GTGgv
 
-[05] [Threads] [Claude Code / Cowork] @artificial.corner ｜ 讚/Score 2,621 / 轉發 481 / 留言 81（總熱度 3,183）
-     摘要：2026-6-5 這是2026年AI工具組合值得複製的。 8個類別，每個類別一個選擇，所有實際用戶真正轉換的原因： 1. 研究 → Gemini 2. 大腦思考 → Claude 3. 應用程式的建立 → Claude Code 4. 網…
-     連結：https://www.threads.net/@artificial.corner/post/DZNEutGHI0M
+[05] [Threads] [Claude Code / Cowork] @hraness ｜ 讚/Score 719 / 轉發 21 / 留言 161（總熱度 901）
+     摘要：AI Threads 2026-9-17 我的軟件工厂今天真的在做饭 22x Devin with SWE-2（使用限制极其宽松） 4x Claude Code with Fable ultracode 爱 Zed
+     連結：https://www.threads.net/@hraness/post/DdW6JXAkS6Q
 
-[06] [Threads] [Claude Code / Cowork] @brandonsmithwrick ｜ 讚/Score 1,710 / 轉發 175 / 留言 119（總熱度 2,004）
-     摘要：Career Advice 2026-3-23 Claude Cowork can apply to 50 jobs in under 30 minutes. Here's how to set it up. 1,710 1,379
-     連結：https://www.threads.net/@brandonsmithwrick/post/DWNfv3ZDc49
+[06] [Threads] [Google NotebookLM] @najmi_rul ｜ 讚/Score 591 / 轉發 155 / 留言 17（總熱度 763）
+     摘要：2026-7-3 我如何使用NotebookLM作為一年級醫學生的最終學生 在臨床學年，會有很多需要閱讀的東西和資訊，從教科書到最近的CPG和國際指南。因此，我相信每個醫學生都應該嘗試這個應用程式，以便輕鬆學習。
+     連結：https://www.threads.net/@najmi_rul/post/DaT55J2k-xd
 
-[07] [Threads] [Cursor / Vibe Coding] @succi0911 ｜ 讚/Score 1,369 / 轉發 256 / 留言 72（總熱度 1,697）
-     摘要：2026-11-4 卧槽，脆蜜分享的vibecoding工作流也太顶了吧，我直接手搓成功了属于文科生的黄金时代来临了 1,369 1,039
-     連結：https://www.threads.net/@succi0911/post/DfUvDJKAYoe
+[07] [Threads] [Gemini Canvas / GAS] @alternativetonet ｜ 讚/Score 589 / 轉發 51 / 留言 20（總熱度 660）
+     摘要：免費開放源的 Windows 10/11 taskbar替換，結合了固定和運行的應用程式，包括搜索、音樂、日曆、系統統計、音量和 AI 用途的小部件
+     連結：https://www.threads.net/@alternativetonet/post/DgkqA4mzF9s
 
-[08] [Threads] [Claude Code / Cowork] @jeff.barker.rei ｜ 讚/Score 1,385 / 轉發 40 / 留言 252（總熱度 1,677）
-     摘要：我的妻子很喜歡我用 Claude Code 建立的這個定制日曆。 它運行在我們收集了灰塵的舊 iPad 上，並且放在我們的廚房裡，方便使用。 它就像一扇天窗，但只需 $0 1,385
-     連結：https://www.threads.net/@jeff.barker.rei/post/DggE0bSEiXz
+[08] [Threads] [Claude Code / Cowork] @lorrell.gold ｜ 讚/Score 455 / 轉發 26 / 留言 67（總熱度 548）
+     摘要：ChatGPT - CEO、COO，建立概念 CLAUDE - 創意導演、策略 MUSE - 個人助理 你如何使用你的 AI 工具？
+     連結：https://www.threads.net/@lorrell.gold/post/Dgp15WUFBYz
 
-[09] [Threads] [Claude Code / Cowork] @melisssaaxm ｜ 讚/Score 934 / 轉發 73 / 留言 77（總熱度 1,084）
-     摘要：大家都在用Claude編輯影片怎麼樣？請問我需要一個簡單的教學影片
-     連結：https://www.threads.net/@melisssaaxm/post/DgmChFuJd4C
+[09] [Threads] [Claude Code / Cowork] @rubenhassid ｜ 讚/Score 300 / 轉發 19 / 留言 16（總熱度 335）
+     摘要：2026-11-17 我找到了欺騙AI偵測器的方法，所以一切都是100%由人生成的。我會教你如何做，但也要知道為什麼你絕不能這樣做： 步驟1. 開啟Claude。 請尋求50個常見的廚房單詞，從“雞肉、米、鹽、胡椒”開始。只是隨機的單詞，…
+     連結：https://www.threads.net/@rubenhassid/post/Df14amCgjc_
 
-[10] [Threads] [n8n / Make 自動化] @slash.horse ｜ 讚/Score 626 / 轉發 88 / 留言 67（總熱度 781）
-     摘要：AI Threads 2026-9-25 原來一人公司 CEO 嘅 AI 工具箱係咁嘅🤯 指揮中心：Grok Bot（CEO 講一句，佢就叫其他工具做嘢） 收發電郵：Gmail（Grok Bot 擬好草稿，CEO 確認先發出） 文件報價：…
-     連結：https://www.threads.net/@slash.horse/post/Ddts6UVk9zf
+[10] [Threads] [Gemini Canvas / GAS] @fattain_naime ｜ 讚/Score 163 / 轉發 20 / 留言 26（總熱度 209）
+     摘要：🎁 免費 Google AI Pro 1 年！ 获得 Gemini Pro、2TB 的存儲空間，以及更多免費。⏱ 只需 2 分鐘即可試用。 ✅ 申請步驟： 1️⃣ 開啟 one.google.com/ai-student 2️⃣ 不符合資…
+     連結：https://www.threads.net/@fattain_naime/post/DgiNQcmnyPT
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 319,213) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 320,000) ｜ Claude Code / Cowork
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
-[2] n8n-io/n8n (★ 213,494) ｜ n8n / Make 自動化 [今日活躍]
+[2] n8n-io/n8n (★ 213,572) ｜ n8n / Make 自動化 [今日活躍]
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
-[3] Graphify-Labs/graphify (★ 158,474) ｜ Claude Code / Cowork
+[3] Graphify-Labs/graphify (★ 158,966) ｜ Claude Code / Cowork
     功能：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify sk…
     連結：https://github.com/Graphify-Labs/graphify
 
-[4] JuliusBrussee/caveman (★ 125,576) ｜ Claude Code / Cowork
+[4] JuliusBrussee/caveman (★ 125,770) ｜ Claude Code / Cowork
     功能：why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool o…
     連結：https://github.com/JuliusBrussee/caveman
 
-[5] addyosmani/agent-skills (★ 123,499) ｜ Google Antigravity
+[5] addyosmani/agent-skills (★ 123,725) ｜ Google Antigravity
     功能：Production-grade engineering skills for AI coding agents.
     連結：https://github.com/addyosmani/agent-skills
