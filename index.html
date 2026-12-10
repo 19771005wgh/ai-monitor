@@ -401,7 +401,7 @@
 
 <nav class="view-tabs">
   <div class="tab-group">
-    <button id="tabViewTool" class="tab-btn active">視角一：6 大 AI 工具熱度總覽</button>
+    <button id="tabViewTool" class="tab-btn active">視角一：9 大 AI 工具熱度總覽</button>
     <button id="tabViewFeed" class="tab-btn">視角二：跨平台貼文與爆文排行</button>
   </div>
   <div class="controls">
@@ -478,12 +478,15 @@
   "use strict";
 
   const TOOLS = [
-    { id: "antigravity", name: "Google Antigravity",      color: "#00e5ff" },
-    { id: "claude",      name: "Claude Code / Cowork",    color: "#ff9100" },
-    { id: "notebooklm",  name: "Google NotebookLM",       color: "#00e676" },
-    { id: "gemini_gas",  name: "Gemini Canvas / GAS",     color: "#2979ff" },
-    { id: "n8n",         name: "n8n / Make 自動化",       color: "#ff5252" },
-    { id: "vibecoding",  name: "Cursor / Vibe Coding",    color: "#d500f9" }
+    { id: "antigravity",  name: "Google Antigravity",     color: "#00e5ff" },
+    { id: "claude",       name: "Claude Code / Cowork",   color: "#ff9100" },
+    { id: "muse",         name: "Meta Muse / Muse Code",  color: "#ff4081" },
+    { id: "openai_codex", name: "OpenAI Codex / ChatGPT", color: "#1de9b6" },
+    { id: "notebooklm",   name: "Google NotebookLM",      color: "#00e676" },
+    { id: "gemini_gas",   name: "Gemini Canvas / GAS",    color: "#2979ff" },
+    { id: "n8n",          name: "n8n / Make 自動化",      color: "#ff5252" },
+    { id: "vibecoding",   name: "Cursor / Vibe Coding",   color: "#d500f9" },
+    { id: "local_llm",    name: "DeepSeek / Ollama 開源", color: "#ffea00" }
   ];
 
   function buildDemoData() {
