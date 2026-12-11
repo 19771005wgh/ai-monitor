@@ -8,3 +8,9 @@
 !threads_data.json
 !morning_brief.txt
 !daily_report.html
+
+# 允許同步跨機交接記憶檔與 AI 工作流規則檔（嚴禁寫入密碼、金鑰或個資）
+!PRD.md
+!ARCHITECTURE.md
+!TASKS.md
+!GEMINI.md
