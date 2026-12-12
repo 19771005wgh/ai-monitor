@@ -1,86 +1,86 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-12
-資料更新時間：2026-12-12 00:00:02
-資料庫總筆數：1,655 筆
-今日新增總數：142 筆（Threads: 87 ｜ Reddit: 46 ｜ GitHub: 9 ｜ PTT: 0）
+基準日期　　：2026-12-13
+資料更新時間：2026-12-13 00:00:02
+資料庫總筆數：1,848 筆
+今日新增總數：198 筆（Threads: 183 ｜ Reddit: 10 ｜ GitHub: 5 ｜ PTT: 0）
 
 --------------------------------------------------------------------
 一、9 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. Meta Muse / Muse Code  ｜ 今日新增 +38 篇 ｜ 累計 116 篇 ｜ 總熱度 237,777
-  2. n8n / Make 自動化         ｜ 今日新增 +24 篇 ｜ 累計 299 篇 ｜ 總熱度 450,428
-  3. Gemini Canvas / GAS    ｜ 今日新增 +21 篇 ｜ 累計 313 篇 ｜ 總熱度 57,209
-  4. OpenAI Codex / ChatGPT ｜ 今日新增 +19 篇 ｜ 累計  96 篇 ｜ 總熱度 899,183
-  5. Google Antigravity     ｜ 今日新增 +15 篇 ｜ 累計 298 篇 ｜ 總熱度 1,367,144
-  6. Claude Code / Cowork   ｜ 今日新增 +13 篇 ｜ 累計 362 篇 ｜ 總熱度 1,987,497
-  7. DeepSeek / Ollama 開源   ｜ 今日新增 + 9 篇 ｜ 累計  43 篇 ｜ 總熱度 1,278,968
-  8. Cursor / Vibe Coding   ｜ 今日新增 + 3 篇 ｜ 累計  78 篇 ｜ 總熱度 22,580
-  9. Google NotebookLM      ｜ 今日新增 + 0 篇 ｜ 累計  50 篇 ｜ 總熱度 42,343
+  1. Meta Muse / Muse Code  ｜ 今日新增 +45 篇 ｜ 累計 161 篇 ｜ 總熱度 240,448
+  2. Claude Code / Cowork   ｜ 今日新增 +44 篇 ｜ 累計 405 篇 ｜ 總熱度 1,995,169
+  3. OpenAI Codex / ChatGPT ｜ 今日新增 +22 篇 ｜ 累計 117 篇 ｜ 總熱度 901,481
+  4. n8n / Make 自動化         ｜ 今日新增 +22 篇 ｜ 累計 321 篇 ｜ 總熱度 450,707
+  5. Google Antigravity     ｜ 今日新增 +20 篇 ｜ 累計 315 篇 ｜ 總熱度 1,369,086
+  6. Cursor / Vibe Coding   ｜ 今日新增 +14 篇 ｜ 累計  92 篇 ｜ 總熱度 22,734
+  7. DeepSeek / Ollama 開源   ｜ 今日新增 +13 篇 ｜ 累計  56 篇 ｜ 總熱度 1,279,841
+  8. Gemini Canvas / GAS    ｜ 今日新增 +13 篇 ｜ 累計 326 篇 ｜ 總熱度 57,616
+  9. Google NotebookLM      ｜ 今日新增 + 5 篇 ｜ 累計  55 篇 ｜ 總熱度 42,362
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [GitHub] [OpenAI Codex / ChatGPT] @NousResearch ｜ ★ 270,617 / Fork 61,827 / Issue 55,048（總熱度 387,492）
-     摘要：【GitHub 專案｜Python】NousResearch/hermes-agent (★ 269788) The agent that grows with you
-     連結：https://github.com/NousResearch/hermes-agent
-
-[02] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 213,846 / Fork 61,815 / Issue 1,317（總熱度 276,978）
-     摘要：【GitHub 專案｜TypeScript】n8n-io/n8n (★ 212489) Fair-code workflow automation platform with native AI capabilities. Combine…
-     連結：https://github.com/n8n-io/n8n
-
-[03] [GitHub] [Claude Code / Cowork] @cheaper-inference ｜ ★ 93,513 / Fork 14,807 / Issue 1,081（總熱度 109,401）
-     摘要：【GitHub 專案｜TypeScript】cheaper-inference/OmniRoute (★ 93278) ~11.8B free tokens a month. 423 providers, 66 with free acc…
-     連結：https://github.com/cheaper-inference/OmniRoute
-
-[04] [GitHub] [Google Antigravity] @koala73 ｜ ★ 92,763 / Fork 14,551 / Issue 331（總熱度 107,645）
+[01] [GitHub] [Google Antigravity] @koala73 ｜ ★ 93,321 / Fork 14,673 / Issue 331（總熱度 108,325）
      摘要：【GitHub 專案｜TypeScript】koala73/worldmonitor (★ 91394) Open-source real-time global intelligence dashboard, REST API, and…
      連結：https://github.com/koala73/worldmonitor
 
-[05] [GitHub] [OpenAI Codex / ChatGPT] @code-yeongyu ｜ ★ 71,476 / Fork 5,871 / Issue 2,652（總熱度 79,999）
+[02] [GitHub] [OpenAI Codex / ChatGPT] @code-yeongyu ｜ ★ 71,494 / Fork 5,871 / Issue 2,652（總熱度 80,017）
      摘要：【GitHub 專案｜TypeScript】code-yeongyu/oh-my-openagent (★ 71435) OmO: Just type "mass ulw" keyword with your prompt. Now yo…
      連結：https://github.com/code-yeongyu/oh-my-openagent
 
-[06] [GitHub] [Claude Code / Cowork] @mksglu ｜ ★ 36,353 / Fork 2,470 / Issue 11（總熱度 38,834）
-     摘要：【GitHub 專案｜JavaScript】mksglu/context-mode (★ 34605) Free, local plugin that keeps tool output out of your coding agent'…
-     連結：https://github.com/mksglu/context-mode
-
-[07] [GitHub] [Google Antigravity] @t8y2 ｜ ★ 33,044 / Fork 3,042 / Issue 1,935（總熱度 38,021）
-     摘要：【GitHub 專案｜Rust】t8y2/dbx (★ 31851) 25 MB lightweight cross-platform database client for 100+ databases, including MySQL…
-     連結：https://github.com/t8y2/dbx
-
-[08] [GitHub] [Claude Code / Cowork] @langbot-app ｜ ★ 22,790 / Fork 2,180 / Issue 67（總熱度 25,037）
+[03] [GitHub] [Claude Code / Cowork] @langbot-app ｜ ★ 23,688 / Fork 2,334 / Issue 67（總熱度 26,089）
      摘要：【GitHub 專案｜Python】langbot-app/LangBot (★ 21382) Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平…
      連結：https://github.com/langbot-app/LangBot
 
-[09] [Threads] [Claude Code / Cowork] @claudeai ｜ 讚/Score 2,201 / 轉發 167 / 留言 119（總熱度 2,487）
-     摘要：Claude Duet 已經退出研究預覽。 這是一個主動的代理人，專門檢查連接工具，如您的電子郵件和日曆，並在不等待被要求時進行任務。 可用於 Pro、Max、Ultra 和 Team 計劃的 150 多個國家，無需等待名單。 2,201
-     連結：https://www.threads.net/@claudeai/post/Dgxt5KrEb11
+[04] [Threads] [Meta Muse / Muse Code] @muse ｜ 讚/Score 992 / 轉發 38 / 留言 87（總熱度 1,117）
+     摘要：如果你眨了眼，這裡是 Muse 這週做了什麼 🧵 AI 內容
+     連結：https://www.threads.net/@muse/post/Dg0lnh4DbGe
 
-[10] [Threads] [Gemini Canvas / GAS] @junaid_jamel ｜ 讚/Score 1,401 / 轉發 148 / 留言 13（總熱度 1,562）
-     摘要：2026-10-28 開放源程式應用程式 我的 GitHub github.com/junaidjamel 1,401
-     連結：https://www.threads.net/@junaid_jamel/post/DfCjTUBjrgM
+[05] [Threads] [Claude Code / Cowork] @viktoroddy ｜ 讚/Score 933 / 轉發 151 / 留言 20（總熱度 1,104）
+     摘要：目前最好的 AI 設計堆疊。稍後感謝我 🔖 1. MotionSites → 原創提示庫，適用於電影式 3D 網站 motionsites.ai 2. MotionSites Studio → 將任何想法轉化為網站準備好的提示 studi…
+     連結：https://www.threads.net/@viktoroddy/post/Dg0fU7ujGS2
+
+[06] [Threads] [Meta Muse / Muse Code] @liz.on.the.web ｜ 讚/Score 865 / 轉發 2 / 留言 130（總熱度 997）
+     摘要：@meta 提供了一副meta眼鏡！ @muse , 等不及要和你見面了！
+     連結：https://www.threads.net/@liz.on.the.web/post/DgyOJhTiIEQ
+
+[07] [Threads] [OpenAI Codex / ChatGPT] @realrileybrown ｜ 讚/Score 660 / 轉發 27 / 留言 38（總熱度 725）
+     摘要：新的 GPT 6.3 Astra 模型在視頻編輯方面非常出色，這是因為「視頻理解」這個概念。 這是第一個具有本土視頻理解的 OpenAI 模型。 早期的模型只會截圖視頻並轉錄音頻，以了解發生了什麼。 現在它可以實際上觀看並聆聽視頻，並告訴…
+     連結：https://www.threads.net/@realrileybrown/post/Dg0vgjvA7jH
+
+[08] [Threads] [Claude Code / Cowork] @rammcodes_ ｜ 讚/Score 500 / 轉發 48 / 留言 13（總熱度 561）
+     摘要：這到底是什麼？💀 有人為了在當地發現和安裝未經審查的AI模型而製作了一個完整的工具包。 它被稱為All Uncensored AI，它幫助你找到AI模型，你的電腦可以真正處理。 它有100多個AI模型的目錄可供探索。基本上，這是一個專注於…
+     連結：https://www.threads.net/@rammcodes_/post/DgzktMVDcYC
+
+[09] [GitHub] [Google Antigravity] @aqua5230 ｜ ★ 398 / Fork 73 / Issue 3（總熱度 474）
+     摘要：【GitHub 專案｜Python】aqua5230/usage (★ 398) Keep your Claude Code, Codex, Antigravity, Grok CLI and Muse Code quota on scr…
+     連結：https://github.com/aqua5230/usage
+
+[10] [GitHub] [Google Antigravity] @phuryn ｜ ★ 385 / Fork 59 / Issue 3（總熱度 447）
+     摘要：【GitHub 專案｜TypeScript】phuryn/grok-build-vscode (★ 378) Grok Build, Muse Code, Antigravity, Claude, Codex & more in one…
+     連結：https://github.com/phuryn/grok-build-vscode
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 321,198) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 321,660) ｜ Claude Code / Cowork
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
-[2] deepseek-ai/deepseek-harness (★ 293,494) ｜ DeepSeek / Ollama 開源
+[2] deepseek-ai/deepseek-harness (★ 293,894) ｜ DeepSeek / Ollama 開源
     功能：DeepSeek Harness: Everything is a Plugin.
     連結：https://github.com/deepseek-ai/deepseek-harness
 
-[3] NousResearch/hermes-agent (★ 270,617) ｜ OpenAI Codex / ChatGPT [今日活躍]
+[3] NousResearch/hermes-agent (★ 270,936) ｜ OpenAI Codex / ChatGPT
     功能：The agent that grows with you
     連結：https://github.com/NousResearch/hermes-agent
 
-[4] n8n-io/n8n (★ 213,846) ｜ n8n / Make 自動化 [今日活躍]
+[4] n8n-io/n8n (★ 213,934) ｜ n8n / Make 自動化
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
-[5] ollama/ollama (★ 189,946) ｜ DeepSeek / Ollama 開源
+[5] ollama/ollama (★ 189,956) ｜ DeepSeek / Ollama 開源
     功能：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
     連結：https://github.com/ollama/ollama
