@@ -1,71 +1,71 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-16
-資料更新時間：2026-12-16 00:00:03
-資料庫總筆數：2,098 筆
-今日新增總數：102 筆（Threads: 45 ｜ Reddit: 54 ｜ GitHub: 3 ｜ PTT: 0）
+基準日期　　：2026-12-17
+資料更新時間：2026-12-17 00:00:03
+資料庫總筆數：2,184 筆
+今日新增總數：86 筆（Threads: 62 ｜ Reddit: 24 ｜ GitHub: 0 ｜ PTT: 0）
 
 --------------------------------------------------------------------
 一、9 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. n8n / Make 自動化         ｜ 今日新增 +19 篇 ｜ 累計 369 篇 ｜ 總熱度 457,034
-  2. DeepSeek / Ollama 開源   ｜ 今日新增 +16 篇 ｜ 累計  90 篇 ｜ 總熱度 1,282,018
-  3. Meta Muse / Muse Code  ｜ 今日新增 +15 篇 ｜ 累計 217 篇 ｜ 總熱度 270,523
-  4. OpenAI Codex / ChatGPT ｜ 今日新增 +14 篇 ｜ 累計 157 篇 ｜ 總熱度 934,771
-  5. Google Antigravity     ｜ 今日新增 +13 篇 ｜ 累計 331 篇 ｜ 總熱度 1,374,511
-  6. Claude Code / Cowork   ｜ 今日新增 +12 篇 ｜ 累計 437 篇 ｜ 總熱度 2,033,113
-  7. Gemini Canvas / GAS    ｜ 今日新增 +11 篇 ｜ 累計 342 篇 ｜ 總熱度 60,431
-  8. Cursor / Vibe Coding   ｜ 今日新增 + 2 篇 ｜ 累計  99 篇 ｜ 總熱度 31,468
-  9. Google NotebookLM      ｜ 今日新增 + 0 篇 ｜ 累計  56 篇 ｜ 總熱度 43,616
+  1. OpenAI Codex / ChatGPT ｜ 今日新增 +18 篇 ｜ 累計 175 篇 ｜ 總熱度 968,518
+  2. Meta Muse / Muse Code  ｜ 今日新增 +17 篇 ｜ 累計 234 篇 ｜ 總熱度 275,887
+  3. DeepSeek / Ollama 開源   ｜ 今日新增 +15 篇 ｜ 累計 105 篇 ｜ 總熱度 1,282,787
+  4. Claude Code / Cowork   ｜ 今日新增 +14 篇 ｜ 累計 451 篇 ｜ 總熱度 2,046,521
+  5. n8n / Make 自動化         ｜ 今日新增 +12 篇 ｜ 累計 381 篇 ｜ 總熱度 457,258
+  6. Gemini Canvas / GAS    ｜ 今日新增 + 7 篇 ｜ 累計 349 篇 ｜ 總熱度 64,684
+  7. Cursor / Vibe Coding   ｜ 今日新增 + 2 篇 ｜ 累計 101 篇 ｜ 總熱度 32,133
+  8. Google NotebookLM      ｜ 今日新增 + 1 篇 ｜ 累計  57 篇 ｜ 總熱度 43,616
+  9. Google Antigravity     ｜ 今日新增 + 0 篇 ｜ 累計 331 篇 ｜ 總熱度 1,375,594
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [GitHub] [Claude Code / Cowork] @Imbad0202 ｜ ★ 60,872 / Fork 4,610 / Issue 60（總熱度 65,542）
-     摘要：【GitHub 專案｜Python】Imbad0202/academic-research-skills (★ 59028) Academic Research Skills for Claude Code: research → wri…
-     連結：https://github.com/Imbad0202/academic-research-skills
+[01] [Threads] [OpenAI Codex / ChatGPT] @evolving.ai ｜ 讚/Score 30,000 / 轉發 1,277 / 留言 548（總熱度 31,825）
+     摘要：AI 正在變得瘋狂。 GPT-6.3 Astra 在 Higgsfield 上使用 Kling 4.5 预覽僅需 6 分鐘就創建了整個動漫場景。 它從頭開始生成了漫畫畫面，然後將其轉化為一場完整的動畫場景，具有一致的角色和電影般的戰鬥舞蹈…
+     連結：https://www.threads.net/@evolving.ai/post/Dg9D8WvjObv
 
-[02] [Threads] [Cursor / Vibe Coding] @kimmonismus ｜ 讚/Score 1,883 / 轉發 78 / 留言 74（總熱度 2,035）
-     摘要：AI Threads 2026-11-27 這看起來太酷了！Blendi 的氛圍編碼了一個完整的巢師沙盒遊戲，使用 Fable 5.2，並剛剛添加了一個新咒語叫做「Cleave」⚔️。沒有 3D 模特兒，沒有紋理，全部都是代碼，直接在瀏覽…
-     連結：https://www.threads.net/@kimmonismus/post/DgP-wXGkUmC
+[02] [Threads] [Claude Code / Cowork] @claudeai ｜ 讚/Score 6,777 / 轉發 419 / 留言 151（總熱度 7,347）
+     摘要：用 Claude 來製作您自己的 Home Screen widgets。 描述您想看到的東西，比如下次會議的筆記或是 pickleball 的得分表，Claude 就會建造它。 Widgets 可以從您連接的應用程式中取出，並保持最新資…
+     連結：https://www.threads.net/@claudeai/post/Dg8APrOEeul
 
-[03] [Threads] [Cursor / Vibe Coding] @leadgenman ｜ 讚/Score 1,709 / 轉發 117 / 留言 112（總熱度 1,938）
-     摘要：Vibe coding 感覺像魔法，直到你試圖發貨。 Lovable 或 v0 這個應用程式在 20 分鐘內建立你，約佔產品的 20%。其他 80% 的應用程式在你第一 100 或 1000 個用戶時就會出現。然後你會學到關於資料庫的使用…
-     連結：https://www.threads.net/@leadgenman/post/Dg4hHWqiANs
+[03] [Threads] [Meta Muse / Muse Code] @zuck ｜ 讚/Score 3,262 / 轉發 216 / 留言 316（總熱度 3,794）
+     摘要：Muse 為Civ提供更多時間的解鎖 -- Muse可在Windows桌面上使用。 AI 內容 3,262
+     連結：https://www.threads.net/@zuck/post/Dg9Uly6jYFM
 
-[04] [Threads] [n8n / Make 自動化] @jbitlog ｜ 讚/Score 1,065 / 轉發 61 / 留言 164（總熱度 1,290）
-     摘要：2026-8-21 AI 員工終於有了雛形🤣 雖然還有很多Bug要調整，至少產出的成品已經可以大幅節省我的時間了 關注比特幣上漲的同時， 也不忘把一人公司搭建好🙆 1,065
-     連結：https://www.threads.net/@jbitlog/post/DcTk6WYkuHZ
+[04] [Threads] [Gemini Canvas / GAS] @tranmautritam ｜ 讚/Score 2,738 / 轉發 273 / 留言 91（總熱度 3,102）
+     摘要：2026-2-26 @framer 簡介器變成了一個 3D AI 動作應用程式 無限畫布 + node 代理 + 直播視頻渲染 我不知道我是如何到達這裡的，但我們現在就在這裡 😅 2,738
+     連結：https://www.threads.net/@tranmautritam/post/DVOVC4IDZY1
 
-[05] [Threads] [DeepSeek / Ollama 開源] @lhmzd ｜ 讚/Score 764 / 轉發 43 / 留言 73（總熱度 880）
-     摘要：2026-11-25 試用了未經審查的AI模型，令人驚嘆。 哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈…
-     連結：https://www.threads.net/@lhmzd/post/DgKI0FAiWYY
+[05] [Threads] [Claude Code / Cowork] @molaisonhoude ｜ 讚/Score 984 / 轉發 28 / 留言 157（總熱度 1,169）
+     摘要：Game Dev 2026-11-25 Claude、Codex 和 Gemini 的 Vibe coding 一台自行車模擬器。所有數據來自網站位置的開放源 GIS，所有樹木都是根據 lidar 高度和 DTM 的景觀安置的。生物系統是…
+     連結：https://www.threads.net/@molaisonhoude/post/DgIorSIlmQk
 
-[06] [Threads] [OpenAI Codex / ChatGPT] @kakudrop ｜ 讚/Score 726 / 轉發 52 / 留言 37（總熱度 815）
-     摘要：生成ai 2026-10-28 Dreamina Seedance 2.5 + OpenAI Codex
-     連結：https://www.threads.net/@kakudrop/post/DfAUr55koLS
+[06] [Threads] [OpenAI Codex / ChatGPT] @openai ｜ 讚/Score 772 / 轉發 79 / 留言 55（總熱度 906）
+     摘要：2026-6-27 介紹 GPT-5.6 Sol 的限量預覽，我們的下一代邊境型模型，以及 GPT-5.6 Terra，為高效、日常工作而設計的平衡型模型，以及 GPT-5.6 Luna，為高產量工作而設計的快速且負擔得起的型號。http…
+     連結：https://www.threads.net/@openai/post/DaEHnWEkrN6
 
-[07] [Threads] [Meta Muse / Muse Code] @kakudrop ｜ 讚/Score 538 / 轉發 33 / 留言 14（總熱度 585）
-     摘要：生成ai 2026-11-26 4DGS + REAL + AI = ✨
-     連結：https://www.threads.net/@kakudrop/post/DgMu6lnEp6r
+[07] [Threads] [Claude Code / Cowork] @abu_bakar_dev ｜ 讚/Score 809 / 轉發 22 / 留言 19（總熱度 850）
+     摘要：2026-11-22 我不只是使用了Gemini Neon 4。我把它做得比Claude Fable 5.2更好。
+     連結：https://www.threads.net/@abu_bakar_dev/post/DgClxQFkb5O
 
-[08] [Threads] [Gemini Canvas / GAS] @focaccia_ai ｜ 讚/Score 525 / 轉發 18 / 留言 28（總熱度 571）
-     摘要：AI影片 2025-9-17 終‧於‧做‧出‧來‧了😵‍💫 要AI一次到位 基本上他辦不到 但至少這次的實驗 已經確認可以完全在 Gemini 體系下生成： 1. 頭尾幀
-     連結：https://www.threads.net/@focaccia_ai/post/DOswADijgbr
+[08] [Threads] [DeepSeek / Ollama 開源] @gudiyacookingrecipe ｜ 讚/Score 255 / 轉發 2 / 留言 481（總熱度 738）
+     摘要：🎂 आज का दिन मेरे लिए बेहद खास है… ❤️ ज़िंदगी के एक और खूबसूरत साल की शुरुआत। भगवान का शुक्रिया हर उस खुशी के लिए, हर उस…
+     連結：https://www.threads.net/@gudiyacookingrecipe/post/Dg_ktfJG_EX
 
-[09] [Threads] [Claude Code / Cowork] @patricegarrison ｜ 讚/Score 229 / 轉發 11 / 留言 163（總熱度 403）
-     摘要：對於那些有 Claude、ChatGPT、Muse 和/或 Grokbot 的人來說，請問你們在互相交流時使用的是什麼？我應該使用 Slacks 嗎？
-     連結：https://www.threads.net/@patricegarrison/post/Dg5B3AIJQA6
+[09] [Threads] [Gemini Canvas / GAS] @yury.ai ｜ 讚/Score 618 / 轉發 54 / 留言 48（總熱度 720）
+     摘要：Threads 寶石 2026-11-27 12個開源項目，為您的業務建立一個AI團隊。 管理：Paperclip、AutoGPT、CrewAI。運營：Agno、OWL。工程：OpenHands、ChatDev、E2B。銷售和支援：Twe…
+     連結：https://www.threads.net/@yury.ai/post/DgNmQckDwsC
 
-[10] [GitHub] [Google Antigravity] @tninja ｜ ★ 308 / Fork 41 / Issue 21（總熱度 370）
-     摘要：【GitHub 專案｜Emacs Lisp】tninja/ai-code-interface.el (★ 308) Unified Emacs interface supporting OpenAI Codex, Antigravity…
-     連結：https://github.com/tninja/ai-code-interface.el
+[10] [Threads] [Meta Muse / Muse Code] @raymond0917 ｜ 讚/Score 201 / 轉發 3 / 留言 445（總熱度 649）
+     摘要：Muse 終於正式開放台灣註冊使用啦 🎉！ ​ 用我的邀請碼 GIED0S 額外獲得不會過期的十億 Token~ （價值 660 元，48 小時內） ​ 記得裝電腦、手機版 App 才可以發揮全部能力 ---
+     連結：https://www.threads.net/@raymond0917/post/Dgv72TrCOeW
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 323,270) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 323,809) ｜ Claude Code / Cowork
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
