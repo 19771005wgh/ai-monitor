@@ -1,86 +1,86 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-21
-資料更新時間：2026-12-21 00:00:02
-資料庫總筆數：2,429 筆
-今日新增總數：47 筆（Threads: 44 ｜ Reddit: 0 ｜ GitHub: 0 ｜ PTT: 3）
+基準日期　　：2026-12-22
+資料更新時間：2026-12-22 00:00:02
+資料庫總筆數：2,476 筆
+今日新增總數：53 筆（Threads: 44 ｜ Reddit: 0 ｜ GitHub: 8 ｜ PTT: 1）
 
 --------------------------------------------------------------------
 一、9 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. Meta Muse / Muse Code  ｜ 今日新增 +11 篇 ｜ 累計 273 篇 ｜ 總熱度 293,767
-  2. Claude Code / Cowork   ｜ 今日新增 +10 篇 ｜ 累計 492 篇 ｜ 總熱度 2,088,816
-  3. n8n / Make 自動化         ｜ 今日新增 + 7 篇 ｜ 累計 411 篇 ｜ 總熱度 460,069
-  4. DeepSeek / Ollama 開源   ｜ 今日新增 + 5 篇 ｜ 累計 152 篇 ｜ 總熱度 1,292,158
-  5. OpenAI Codex / ChatGPT ｜ 今日新增 + 5 篇 ｜ 累計 212 篇 ｜ 總熱度 981,595
-  6. Gemini Canvas / GAS    ｜ 今日新增 + 4 篇 ｜ 累計 381 篇 ｜ 總熱度 71,388
-  7. Google Antigravity     ｜ 今日新增 + 2 篇 ｜ 累計 341 篇 ｜ 總熱度 1,381,455
-  8. Google NotebookLM      ｜ 今日新增 + 2 篇 ｜ 累計  60 篇 ｜ 總熱度 43,653
-  9. Cursor / Vibe Coding   ｜ 今日新增 + 1 篇 ｜ 累計 107 篇 ｜ 總熱度 70,942
+  1. Meta Muse / Muse Code  ｜ 今日新增 +15 篇 ｜ 累計 288 篇 ｜ 總熱度 294,805
+  2. Claude Code / Cowork   ｜ 今日新增 + 9 篇 ｜ 累計 500 篇 ｜ 總熱度 2,103,194
+  3. DeepSeek / Ollama 開源   ｜ 今日新增 + 6 篇 ｜ 累計 157 篇 ｜ 總熱度 1,294,571
+  4. OpenAI Codex / ChatGPT ｜ 今日新增 + 6 篇 ｜ 累計 217 篇 ｜ 總熱度 985,445
+  5. n8n / Make 自動化         ｜ 今日新增 + 6 篇 ｜ 累計 415 篇 ｜ 總熱度 460,449
+  6. Gemini Canvas / GAS    ｜ 今日新增 + 6 篇 ｜ 累計 387 篇 ｜ 總熱度 71,408
+  7. Google Antigravity     ｜ 今日新增 + 5 篇 ｜ 累計 345 篇 ｜ 總熱度 1,422,378
+  8. Cursor / Vibe Coding   ｜ 今日新增 + 0 篇 ｜ 累計 107 篇 ｜ 總熱度 70,944
+  9. Google NotebookLM      ｜ 今日新增 + 0 篇 ｜ 累計  60 篇 ｜ 總熱度 43,654
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [Threads] [Claude Code / Cowork] @ashutosh.s.ai ｜ 讚/Score 2,315 / 轉發 240 / 留言 233（總熱度 2,788）
-     摘要：如果你還沒取消Claude的訂閱，請立即取消。我們不能讓AI實驗室這樣決定未來並控制知識。 Anthropic表示，下一個Opus將預設阻止所有模型尺寸的LLM預訓練，未來的模型也可能阻止RL。自Fable 5.2發布以來，他們還改變了對…
-     連結：https://www.threads.net/@ashutosh.s.ai/post/DhIJXw7HbpH
+[01] [GitHub] [OpenAI Codex / ChatGPT] @NousResearch ｜ ★ 275,114 / Fork 62,907 / Issue 55,048（總熱度 393,069）
+     摘要：【GitHub 專案｜Python】NousResearch/hermes-agent (★ 269788) The agent that grows with you
+     連結：https://github.com/NousResearch/hermes-agent
 
-[02] [Threads] [OpenAI Codex / ChatGPT] @thesaurabhsource ｜ 讚/Score 673 / 轉發 91 / 留言 26（總熱度 790）
-     摘要：2026-7-22 GPT 圖像 2.0 by ChatGPT 使用 ChatGPT 的 1 個提示和產品圖像，創建這樣的產品廣告創意內容。 以下是提示連結 https://techyheaven.com/ai-product-poste…
-     連結：https://www.threads.net/@thesaurabhsource/post/DbGDwgagFwG
+[02] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 214,852 / Fork 61,921 / Issue 1,317（總熱度 278,090）
+     摘要：【GitHub 專案｜TypeScript】n8n-io/n8n (★ 212489) Fair-code workflow automation platform with native AI capabilities. Combine…
+     連結：https://github.com/n8n-io/n8n
 
-[03] [Threads] [Meta Muse / Muse Code] @alexandr ｜ 讚/Score 515 / 轉發 34 / 留言 95（總熱度 644）
-     摘要：Muse 2026-9-28 你现在可以在你的Instagram个人资料中添加你的灵感来源！ 向你的朋友展示你的超级智力助手 :)
-     連結：https://www.threads.net/@alexandr/post/DdzSypOjj3i
+[03] [GitHub] [DeepSeek / Ollama 開源] @ollama ｜ ★ 190,944 / Fork 19,773 / Issue 5,053（總熱度 215,770）
+     摘要：【GitHub 專案｜Go】ollama/ollama (★ 189796) Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge…
+     連結：https://github.com/ollama/ollama
 
-[04] [Threads] [n8n / Make 自動化] @fiqrihafzainislami ｜ 讚/Score 499 / 轉發 23 / 留言 104（總熱度 626）
-     摘要：2026-11-6 banyak kumpeni dari China, Singapore, Malaysia dan Indo minta gue untuk cariin talent yang kerja di bidang: D…
-     連結：https://www.threads.net/@fiqrihafzainislami/post/DfZ2nFEoDs9
+[04] [GitHub] [Claude Code / Cowork] @cheaper-inference ｜ ★ 95,407 / Fork 15,247 / Issue 1,081（總熱度 111,735）
+     摘要：【GitHub 專案｜TypeScript】cheaper-inference/OmniRoute (★ 93278) ~11.8B free tokens a month. 423 providers, 66 with free acc…
+     連結：https://github.com/cheaper-inference/OmniRoute
 
-[05] [Threads] [Gemini Canvas / GAS] @kootenay_eric ｜ 讚/Score 421 / 轉發 3 / 留言 27（總熱度 451）
-     摘要：嗯，我想知道為什麼它是「Gemini Helium」，而不是像其他型號一樣是「Gemini 4 Helium」？
-     連結：https://www.threads.net/@kootenay_eric/post/DhGS8NTn2nu
+[05] [GitHub] [Google Antigravity] @koala73 ｜ ★ 95,922 / Fork 15,017 / Issue 331（總熱度 111,270）
+     摘要：【GitHub 專案｜TypeScript】koala73/worldmonitor (★ 91394) Open-source real-time global intelligence dashboard, REST API, and…
+     連結：https://github.com/koala73/worldmonitor
 
-[06] [Threads] [Meta Muse / Muse Code] @adocgu ｜ 讚/Score 310 / 轉發 14 / 留言 58（總熱度 382）
-     摘要：2026-12-11 用Muse試試生成影片
-     連結：https://www.threads.net/@adocgu/post/DgzuRIEEgsu
+[06] [GitHub] [Google Antigravity] @wrong-nebula ｜ ★ 34,988 / Fork 2,678 / Issue 325（總熱度 37,991）
+     摘要：【GitHub 專案｜Rust】wrong-nebula/sculta (★ 34988) A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alter…
+     連結：https://github.com/wrong-nebula/sculta
 
-[07] [Threads] [DeepSeek / Ollama 開源] @pzir0 ｜ 讚/Score 65 / 轉發 1 / 留言 53（總熱度 119）
-     摘要：AI Threads "DeepSeek 比 Opus 5.5 好。" 停止它。 我每天都在使用 DeepSeek。我每月燃烧数十亿的代币。我希望它能超越 Opus 5.5。 但它沒有。我很快就會對此與 Opus 5.5、neon、氫和…
-     連結：https://www.threads.net/@pzir0/post/Dg9MynTiHe0
+[07] [GitHub] [n8n / Make 自動化] @windmill-labs ｜ ★ 19,189 / Fork 1,206 / Issue 865（總熱度 21,260）
+     摘要：【GitHub 專案｜Rust】windmill-labs/windmill (★ 18771) Code-first platform for workflows, apps and AI agents, on the fastest…
+     連結：https://github.com/windmill-labs/windmill
 
-[08] [Threads] [OpenAI Codex / ChatGPT] @loewenzahne ｜ 讚/Score 94 / 轉發 2 / 留言 13（總熱度 109）
-     摘要：OpenAI，這簡直令人憤怒！ChatGPT + Codex 本該代表 1+1=2，但你們卻把它變成 1+1=1！我付費使用 Plus 服務，但我的配額在不到兩小時內就被用完了。使用者們到處都在抱怨。停止削弱付費訂閱服務！如果你們繼續這樣…
-     連結：https://www.threads.net/@loewenzahne/post/DhE28EGF-rA
+[08] [Threads] [Claude Code / Cowork] @zufarrizal ｜ 讚/Score 1,652 / 轉發 198 / 留言 69（總熱度 1,919）
+     摘要：AI Threads Claude Code 超級優惠 6 個月!!! (免費) https://claude.com/contact-sales/claude-for-oss 享受... 1,652
+     連結：https://www.threads.net/@zufarrizal/post/DhJ7y6jEuN0
 
-[09] [Threads] [OpenAI Codex / ChatGPT] @wesleyli.wewa ｜ 讚/Score 65 / 轉發 1 / 留言 27（總熱度 93）
-     摘要：我已付費使用ChatGPT Plus，主要使用Chat。合併Chat/Work後，使用GPT-6.3 Astra Light撰寫三封普通電子郵件所佔的使用量佔31%。 統一的介面尚可接受，但合併分開的配額而不證明其容量是否相等則不行。 請…
-     連結：https://www.threads.net/@wesleyli.wewa/post/DhBj-rrDm8R
+[09] [Threads] [OpenAI Codex / ChatGPT] @itsnakuldash ｜ 讚/Score 1,468 / 轉發 126 / 留言 158（總熱度 1,752）
+     摘要：AI Threads 2026-10-25 我根據承諾與現實的比較，將 9 個人工智能代理排列為 9 號。 有些完全符合了預期。 有些...仍然需要全職的保姆 1,468
+     連結：https://www.threads.net/@itsnakuldash/post/De5xafuDY8S
 
-[10] [Threads] [OpenAI Codex / ChatGPT] @theromanknox ｜ 讚/Score 65 / 轉發 5 / 留言 4（總熱度 74）
-     摘要：2026-9-15 5 個 AI 代理人正在 Github 上爆紅 他們一起取代了一個機構、一個視頻工作室和一個半個開發團隊。所有內容都是免費的：
-     連結：https://www.threads.net/@theromanknox/post/DdTvHgKiCNu
+[10] [Threads] [Claude Code / Cowork] @leadgenman ｜ 讚/Score 1,473 / 轉發 96 / 留言 71（總熱度 1,640）
+     摘要：我請Claude Code為我打造了一個2027年的計劃工具。365天的日期都出現在一個螢幕上，任何能推動我朝著今年目標前進的事情都會以單一的顏色顯示出來。 畫面頂部還有一個火箭。只有當我記錄到真正的進展時，火箭才會升起，這樣我就能視覺上…
+     連結：https://www.threads.net/@leadgenman/post/DhIZDRjiHL_
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
 --------------------------------------------------------------------
-[1] affaan-m/ECC (★ 324,963) ｜ Claude Code / Cowork
+[1] affaan-m/ECC (★ 326,116) ｜ Claude Code / Cowork
     功能：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first develop…
     連結：https://github.com/affaan-m/ECC
 
-[2] deepseek-ai/deepseek-harness (★ 297,120) ｜ DeepSeek / Ollama 開源
+[2] deepseek-ai/deepseek-harness (★ 298,267) ｜ DeepSeek / Ollama 開源
     功能：DeepSeek Harness: Everything is a Plugin.
     連結：https://github.com/deepseek-ai/deepseek-harness
 
-[3] NousResearch/hermes-agent (★ 274,473) ｜ OpenAI Codex / ChatGPT
+[3] NousResearch/hermes-agent (★ 275,114) ｜ OpenAI Codex / ChatGPT [今日活躍]
     功能：The agent that grows with you
     連結：https://github.com/NousResearch/hermes-agent
 
-[4] n8n-io/n8n (★ 214,577) ｜ n8n / Make 自動化
+[4] n8n-io/n8n (★ 214,852) ｜ n8n / Make 自動化 [今日活躍]
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
-[5] ollama/ollama (★ 190,621) ｜ DeepSeek / Ollama 開源
+[5] ollama/ollama (★ 190,944) ｜ DeepSeek / Ollama 開源 [今日活躍]
     功能：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
     連結：https://github.com/ollama/ollama
