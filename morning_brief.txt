@@ -1,66 +1,66 @@
 ﻿====================================================================
 === 跨平台 AI 工具情報晨報（08:00 上班速覽版） ===
 ====================================================================
-基準日期　　：2026-12-29
-資料更新時間：2026-12-29 00:00:02
-資料庫總筆數：2,869 筆
-今日新增總數：52 筆（Threads: 47 ｜ Reddit: 0 ｜ GitHub: 5 ｜ PTT: 0）
+基準日期　　：2026-12-30
+資料更新時間：2026-12-30 00:00:02
+資料庫總筆數：2,928 筆
+今日新增總數：59 筆（Threads: 59 ｜ Reddit: 0 ｜ GitHub: 0 ｜ PTT: 0）
 
 --------------------------------------------------------------------
 一、9 大 AI 工具今日聲量排行
 --------------------------------------------------------------------
-  1. Meta Muse / Muse Code  ｜ 今日新增 +16 篇 ｜ 累計 397 篇 ｜ 總熱度 336,409
-  2. Claude Code / Cowork   ｜ 今日新增 +12 篇 ｜ 累計 569 篇 ｜ 總熱度 2,186,595
-  3. DeepSeek / Ollama 開源   ｜ 今日新增 + 7 篇 ｜ 累計 194 篇 ｜ 總熱度 1,311,331
-  4. OpenAI Codex / ChatGPT ｜ 今日新增 + 6 篇 ｜ 累計 255 篇 ｜ 總熱度 995,970
-  5. n8n / Make 自動化         ｜ 今日新增 + 6 篇 ｜ 累計 462 篇 ｜ 總熱度 465,092
-  6. Gemini Canvas / GAS    ｜ 今日新增 + 3 篇 ｜ 累計 436 篇 ｜ 總熱度 73,582
-  7. Google Antigravity     ｜ 今日新增 + 1 篇 ｜ 累計 362 篇 ｜ 總熱度 1,530,009
-  8. Google NotebookLM      ｜ 今日新增 + 1 篇 ｜ 累計  69 篇 ｜ 總熱度 43,765
-  9. Cursor / Vibe Coding   ｜ 今日新增 + 0 篇 ｜ 累計 125 篇 ｜ 總熱度 74,260
+  1. Meta Muse / Muse Code  ｜ 今日新增 +19 篇 ｜ 累計 416 篇 ｜ 總熱度 339,196
+  2. Claude Code / Cowork   ｜ 今日新增 +10 篇 ｜ 累計 579 篇 ｜ 總熱度 2,194,627
+  3. n8n / Make 自動化         ｜ 今日新增 +10 篇 ｜ 累計 472 篇 ｜ 總熱度 465,194
+  4. Gemini Canvas / GAS    ｜ 今日新增 + 8 篇 ｜ 累計 444 篇 ｜ 總熱度 73,666
+  5. DeepSeek / Ollama 開源   ｜ 今日新增 + 5 篇 ｜ 累計 199 篇 ｜ 總熱度 1,311,501
+  6. Google Antigravity     ｜ 今日新增 + 3 篇 ｜ 累計 365 篇 ｜ 總熱度 1,532,780
+  7. OpenAI Codex / ChatGPT ｜ 今日新增 + 2 篇 ｜ 累計 257 篇 ｜ 總熱度 1,006,207
+  8. Cursor / Vibe Coding   ｜ 今日新增 + 1 篇 ｜ 累計 126 篇 ｜ 總熱度 74,940
+  9. Google NotebookLM      ｜ 今日新增 + 1 篇 ｜ 累計  70 篇 ｜ 總熱度 43,765
 
 --------------------------------------------------------------------
 二、今日 Top 10 必看精選爆文（依互動熱度／Star 數排序）
 --------------------------------------------------------------------
-[01] [GitHub] [OpenAI Codex / ChatGPT] @NousResearch ｜ ★ 276,881 / Fork 63,654 / Issue 55,048（總熱度 395,583）
-     摘要：【GitHub 專案｜Python】NousResearch/hermes-agent (★ 269788) The agent that grows with you
-     連結：https://github.com/NousResearch/hermes-agent
+[01] [Threads] [OpenAI Codex / ChatGPT] @nickai216 ｜ 讚/Score 7,661 / 轉發 1,744 / 留言 722（總熱度 10,127）
+     摘要：2025-8-2 我想蓋一個樓 關於ai 所有課程的樓 可以拿到認證 證書的 不管是學校 大學 研究所 學士後 不管是 職訓局 企業開課 不管是 資策會 經濟部 不管是Google OpenAi AWS
+     連結：https://www.threads.net/@nickai216/post/DM20oKTJgw3
 
-[02] [GitHub] [n8n / Make 自動化] @n8n-io ｜ ★ 215,830 / Fork 62,031 / Issue 1,317（總熱度 279,178）
-     摘要：【GitHub 專案｜TypeScript】n8n-io/n8n (★ 212489) Fair-code workflow automation platform with native AI capabilities. Combine…
-     連結：https://github.com/n8n-io/n8n
+[02] [Threads] [Claude Code / Cowork] @leadgenman ｜ 讚/Score 4,296 / 轉發 565 / 留言 118（總熱度 4,979）
+     摘要：2026-12-16 每位視頻創作者都應該標記的10個免費Claude Code技能： 1. HyperFrames：107.7k ⭐（編輯您的影片） 2. OpenMontage：88.9k ⭐（提示視頻） 3. Video Use：3…
+     連結：https://www.threads.net/@leadgenman/post/DhAc1p8CHel
 
-[03] [GitHub] [OpenAI Codex / ChatGPT] @code-yeongyu ｜ ★ 71,655 / Fork 5,874 / Issue 2,652（總熱度 80,181）
-     摘要：【GitHub 專案｜TypeScript】code-yeongyu/oh-my-openagent (★ 71435) OmO: Just type "mass ulw" keyword with your prompt. Now yo…
-     連結：https://github.com/code-yeongyu/oh-my-openagent
+[03] [Threads] [Meta Muse / Muse Code] @muse ｜ 讚/Score 1,147 / 轉發 45 / 留言 191（總熱度 1,383）
+     摘要：Muse 2026-12-14 你關心的事情 🤝 認識你一直需要的工具或追蹤器。 只需描述你想要的東西，你的 Muse 就會直接將其建成你的應用程式。 1,147
+     連結：https://www.threads.net/@muse/post/Dg5bbBwktex
 
-[04] [GitHub] [Claude Code / Cowork] @langbot-app ｜ ★ 27,650 / Fork 2,606 / Issue 67（總熱度 30,323）
-     摘要：【GitHub 專案｜Python】langbot-app/LangBot (★ 21382) Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平…
-     連結：https://github.com/langbot-app/LangBot
+[04] [Threads] [Claude Code / Cowork] @joyus22 ｜ 讚/Score 889 / 轉發 183 / 留言 67（總熱度 1,139）
+     摘要：停止在複雜的3D上浪費時間。🎬 這16個免費的GitHub存檔可以將Claude Code / Codex變成你自己的2D和2.5D卡通動畫工作室。 不需要龐大的動畫團隊。 🎨 卡通動畫與貼圖人 1. 貼圖人導演 → https://gi…
+     連結：https://www.threads.net/@joyus22/post/Dhe160XEfqy
 
-[05] [Threads] [DeepSeek / Ollama 開源] @tuli.lun ｜ 讚/Score 5,284 / 轉發 38 / 留言 29（總熱度 5,351）
-     摘要：Harry Potter Me acabo de dar cuenta que tengo una Mcgonagall 🤎 AI 內容 5,284
-     連結：https://www.threads.net/@tuli.lun/post/Dhd-fYWgZ5h
+[05] [Threads] [Claude Code / Cowork] @joyus22 ｜ 讚/Score 665 / 轉發 79 / 留言 82（總熱度 826）
+     摘要：人們正在忽視Claude Opus 5.6在動漫創作中的潛力。🎬 給Claude Code提供正確的12個GitHub存儲庫，你就擁有了建立自己的AI動漫工作室的基礎。 故事板 → 角色一致性 → 鏡頭帧 → 動畫 → 上色 → 複合 →…
+     連結：https://www.threads.net/@joyus22/post/Dhe1coEEdwQ
 
-[06] [Threads] [Claude Code / Cowork] @tech.bakery ｜ 讚/Score 887 / 轉發 50 / 留言 183（總熱度 1,120）
-     摘要：AI Threads 2026-8-8 有人真的能用Claude / ChatGPT / agents 自動化他們生活中有意義的一部分嗎？
-     連結：https://www.threads.net/@tech.bakery/post/DbyLta8FOfA
+[06] [Threads] [Meta Muse / Muse Code] @muse ｜ 讚/Score 610 / 轉發 83 / 留言 100（總熱度 793）
+     摘要：2026-10-23 日本，康尼奇瓦！🇯🇵 认识Muse，你的私人代理，每天为你完成任务。 在muse.ai下载应用程序
+     連結：https://www.threads.net/@muse/post/De0MqMgEQs6
 
-[07] [Threads] [Claude Code / Cowork] @copper0722 ｜ 讚/Score 731 / 轉發 86 / 留言 52（總熱度 869）
-     摘要：Claude Cowork 2026-3-3 這是 Claude 的新手分享，分享給沒用過 Claude 的醫療同溫層。 首先，我在 Macbook Pro 建了一個資料夾，然後把過去 10 年的台灣腎病年報丟進去。 接著，我就開啟一項專…
-     連結：https://www.threads.net/@copper0722/post/DVajl8DAWQJ
+[07] [Threads] [Cursor / Vibe Coding] @cab_late ｜ 讚/Score 573 / 轉發 68 / 留言 28（總熱度 669）
+     摘要：2026-11-11 拿到 Fable 5.2 的第一時間，可別浪費他們來做一些 Opus5.5 就能做的事情，只要讓 Fable 燒一次大的，就可以讓你省下後面大量的時間與額度。 有沒有想過你的執行環境已經淤積多久沒有好好整理，或者已經…
+     連結：https://www.threads.net/@cab_late/post/DfmfMGKFItE
 
-[08] [Threads] [Meta Muse / Muse Code] @anasellschicago ｜ 讚/Score 276 / 轉發 0 / 留言 219（總熱度 495）
-     摘要：2026-12-18 有人在使用Muse嗎？
-     連結：https://www.threads.net/@anasellschicago/post/DhEVxfOGK8S
+[08] [Threads] [Google Antigravity] @rammcodes_ ｜ 讚/Score 406 / 轉發 41 / 留言 45（總熱度 492）
+     摘要：2026-12-3 瘋狂是真實的。🥵 有人對 Antigravity 的無效性感到沮喪，並建立了一個插件來超載它。 這被稱為 agy-fast，它有助於： ~ LLM 轉數率減少 34%。 ~ 預測 token 限制減少 31%。 ~ 上…
+     連結：https://www.threads.net/@rammcodes_/post/Dge97asDj5e
 
-[09] [Threads] [Claude Code / Cowork] @abbychi_weekly ｜ 讚/Score 407 / 轉發 11 / 留言 34（總熱度 452）
-     摘要：2026-4-14 今天去一家台北的醫美診所企業內訓 ​ 七個小時 帶著老闆+兩位行銷部同仁從零到有 用 Claude Code 建造了四套系統 社群自動化發文 客服系統
-     連結：https://www.threads.net/@abbychi_weekly/post/DXFIemVgSpU
+[09] [Threads] [Claude Code / Cowork] @andriy.viy ｜ 讚/Score 293 / 轉發 8 / 留言 108（總熱度 409）
+     摘要：人們認為視覺編碼只是“Claude，為我的應用程式建立一個漂亮的UI。” 與此同時，我坐在這裡在筆記本上一遍又一遍地繪製相同的畫面，然後在筆記型電腦上製作模型。然後我睡覺了一覺，第二天早上醒來又打開筆記本。 可能這就是為什麼我的應用程式看…
+     連結：https://www.threads.net/@andriy.viy/post/DhgoRTnjHHA
 
-[10] [Threads] [n8n / Make 自動化] @gypzzee ｜ 讚/Score 249 / 轉發 12 / 留言 71（總熱度 332）
-     摘要：我在11月下載了Muse，並花30美元讓它為我開設了一個Etsy商店。 從那時起，它為我的帖子、我的商品列表、我的包裝紙、我的T恤等製作了所有內容。55筆數字下載銷售和訂製T恤。總收入為431美元。 我不知道如何做到所有這些。我只需告訴它…
-     連結：https://www.threads.net/@gypzzee/post/DhbKRz3jY92
+[10] [Threads] [Meta Muse / Muse Code] @tastes_of_bri ｜ 讚/Score 132 / 轉發 5 / 留言 59（總熱度 196）
+     摘要：2026-12-3 那個Muse Ai助手是個改變遊戲的東西，而且它是免費的，這簡直瘋了，它真的做了你需要的一切！！
+     連結：https://www.threads.net/@tastes_of_bri/post/DgdDxHBEfh8
 
 --------------------------------------------------------------------
 三、GitHub 熱門開源專案速報（Top 5）
@@ -73,11 +73,11 @@
     功能：DeepSeek Harness: Everything is a Plugin.
     連結：https://github.com/deepseek-ai/deepseek-harness
 
-[3] NousResearch/hermes-agent (★ 276,881) ｜ OpenAI Codex / ChatGPT [今日活躍]
+[3] NousResearch/hermes-agent (★ 276,881) ｜ OpenAI Codex / ChatGPT
     功能：The agent that grows with you
     連結：https://github.com/NousResearch/hermes-agent
 
-[4] n8n-io/n8n (★ 215,830) ｜ n8n / Make 自動化 [今日活躍]
+[4] n8n-io/n8n (★ 215,830) ｜ n8n / Make 自動化
     功能：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self…
     連結：https://github.com/n8n-io/n8n
 
